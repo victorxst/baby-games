@@ -55,6 +55,8 @@ body {
   justify-content: space-between;
   gap: 10px;
   z-index: 5;
+  /* 左上角为共享的「首页」按钮预留空间 */
+  padding-left: calc(var(--bgh-w, 0px) + 8px);
 }
 .top-left, .top-right { display: flex; align-items: center; gap: clamp(8px, 1vw, 14px); }
 .icon-btn {

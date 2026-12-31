@@ -339,7 +339,7 @@
     Audio.unlock();
     if (view === 'home') {
       Audio.playEffectAlone('pop', 0.5);
-      location.href = '../index.html';
+      location.href = '../../index.html';
     } else {
       Audio.playEffectAlone('pop', 0.55);
       showView('home');

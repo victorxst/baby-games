@@ -74,7 +74,9 @@ html, body {
 .icon-btn:active { transform: translateY(4px); box-shadow: 0 2px 0 rgba(86, 132, 168, .16); }
 .icon-btn svg { width: 54%; height: 54%; }
 .icon-btn.off { color: #B4BCCB; }
-.left-btn { top: clamp(10px, 1.6vh, 20px); left: var(--edge-x); }
+.left-btn { top: clamp(10px, 1.6vh, 20px); left: calc(var(--edge-x) + var(--bgh-w, 0px) + 8px); }
+/* 首页直接用左上角共用「首页」按钮，隐藏重复的返回键 */
+body.on-home .left-btn { visibility: hidden; }
 .sound-btn { bottom: clamp(10px, 2vh, 22px); right: var(--edge-x); }
 
 .lang-pill {

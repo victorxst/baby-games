@@ -111,7 +111,9 @@ html, body {
 /* ---------------- 字母互动页 ---------------- */
 .top-bar {
   position: absolute; top: clamp(10px, 2vh, 22px);
-  left: clamp(10px, 2vw, 26px); right: clamp(10px, 2vw, 26px);
+  /* 左上角为共享的「首页」按钮预留空间 */
+  left: calc(clamp(10px, 2vw, 26px) + var(--bgh-w, 0px) + 10px);
+  right: clamp(10px, 2vw, 26px);
   display: flex; align-items: center; justify-content: space-between;
   z-index: 6; pointer-events: none;
 }

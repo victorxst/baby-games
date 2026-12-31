@@ -448,7 +448,10 @@
    category 可选：chinese（语文） / math（数学） / english（英语）
    icon 可选：book / apple / music / numbers / shapes / size / abc / match / cat / palette
    file 为 null 时显示「准备中」并弹出温柔提示；填好路径后自动变成可点击进入。
-   建议每个小游戏页面左上角放一个返回按钮：<a href="../index.html">返回乐园</a>
+   每个小游戏页面都必须带「返回首页」按钮：在 </body> 前用 script 标签引入共享脚本即可
+     games/<游戏名>/index.html：src="../shared/home-button.js"
+     games/xxx.html：src="shared/home-button.js"
+   脚本会自动在左上角注入「首页」按钮并链接回本页（站点根目录 index.html），不要自行手写。
    ===================================================================== */
 const GAMES = [
   { id: 'hanzi',    title: '认汉字',   sub: '20主题 · 100个汉字', category: 'chinese', icon: 'book',    file: 'games/hanzi/index.html', say: '汉字小乐园' },

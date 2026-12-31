@@ -54,7 +54,9 @@ body {
   min-height: clamp(48px, 7.4vh, 70px);
   z-index: 20;
 }
-.ui-left, .ui-right { display: flex; align-items: center; gap: clamp(8px, 1vw, 14px); }
+.ui-left, .ui-right { display: flex; align-items: center; gap: clamp(8px, 1vw, 14px); flex: 0 0 auto; }
+/* 左上角为共享的「首页」按钮预留空间；窄屏下共享按钮自动变为纯图标 */
+.ui-left { margin-left: calc(var(--bgh-w, 0px) + 8px); }
 .icon-btn {
   min-width: clamp(48px, 7vh, 66px);
   height: clamp(48px, 7vh, 66px);
@@ -64,6 +66,7 @@ body {
   display: grid; place-items: center;
   cursor: pointer; padding: 0 12px;
   font-family: inherit; font-size: clamp(14px, 2vh, 19px); font-weight: 900;
+  white-space: nowrap; flex: 0 0 auto;
   transition: transform .15s ease, box-shadow .15s ease;
 }
 .icon-btn:hover { transform: translateY(-2px); }
@@ -80,6 +83,18 @@ body {
   background: #fff; box-shadow: 0 5px 0 rgba(104, 88, 120, .07);
   font-size: clamp(17px, 2.6vh, 25px); font-weight: 900; color: #FF7B62;
   white-space: nowrap; letter-spacing: .03em;
+  flex: 0 1 auto; min-width: 0; overflow: hidden;
+}
+@media (max-width: 900px) {
+  :root { --bgh-w: var(--bgh-h); }
+  #bgHomeBtn { padding: 0; }
+  #bgHomeBtn span { display: none; }
+  #backBtn { padding: 0; }
+  #backBtn span { display: none; }
+  .brand-chip { font-size: clamp(15px, 2vh, 19px); padding: clamp(5px, .8vh, 9px) clamp(8px, 1.4vw, 14px); gap: 6px; }
+}
+@media (max-width: 520px) {
+  .brand-chip { display: none; }
 }
 .brand-chip .chip-emoji { font-size: 1.15em; }
 .brand-chip .stage-no {

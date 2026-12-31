@@ -42,6 +42,10 @@
       ? `<span class="chip-emoji">☀️</span><span>第${stageId}阶段 · ${currentStage().title}</span>`
       : `<span class="chip-emoji">☀️</span><span>汉字小乐园</span>`;
     $('backText').textContent = name === 'home' ? '返回乐园' : name === 'garden' ? '返回' : '主题列表';
+    /* 首页已有左上角共用「首页」按钮，避免重复入口 */
+    const backBtn = $('backBtn');
+    backBtn.style.display = name === 'home' ? 'none' : '';
+    backBtn.setAttribute('aria-label', name === 'home' ? '返回首页' : name === 'garden' ? '返回' : '返回主题列表');
     $('gardenBtn').style.display = name === 'garden' ? 'none' : '';
   }
 
