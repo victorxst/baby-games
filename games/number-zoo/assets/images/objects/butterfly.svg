@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img">
+<defs>
+  <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#5B6B7C" stop-opacity=".22"/>
+    <stop offset="100%" stop-color="#5B6B7C" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#FFB3D9"/><stop offset="100%" stop-color="#E97CC0"/>
+  </linearGradient>
+  <linearGradient id="wing2" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD1A9"/><stop offset="100%" stop-color="#FF9FC4"/>
+  </linearGradient>
+  <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#C79BE0"/><stop offset="100%" stop-color="#9A6EC4"/>
+  </linearGradient>
+</defs>
+<ellipse cx="120" cy="214" rx="58" ry="11" fill="url(#shadow)"/>
+  <!-- 上翅 -->
+  <path d="M116 116 C96 62 44 44 34 76 C24 108 66 132 114 130 Z" fill="url(#wing)" stroke="#D46BA8" stroke-width="4"/>
+  <path d="M124 116 C144 62 196 44 206 76 C216 108 174 132 126 130 Z" fill="url(#wing)" stroke="#D46BA8" stroke-width="4"/>
+  <!-- 下翅 -->
+  <path d="M114 130 C84 136 46 158 58 184 C70 208 106 186 118 152 Z" fill="url(#wing2)" stroke="#C767A6" stroke-width="4"/>
+  <path d="M126 130 C156 136 194 158 182 184 C170 208 134 186 122 152 Z" fill="url(#wing2)" stroke="#C767A6" stroke-width="4"/>
+  <circle cx="68" cy="88" r="11" fill="#FFF3C6" opacity=".85"/>
+  <circle cx="172" cy="88" r="11" fill="#FFF3C6" opacity=".85"/>
+  <circle cx="82" cy="172" r="7" fill="#FFF3C6" opacity=".8"/>
+  <circle cx="158" cy="172" r="7" fill="#FFF3C6" opacity=".8"/>
+  <!-- 触角 -->
+  <path d="M112 98 C104 76 92 68 84 66 M128 98 C136 76 148 68 156 66" fill="none" stroke="#7B557E" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="83" cy="65" r="5" fill="#FF9E8B"/><circle cx="157" cy="65" r="5" fill="#FF9E8B"/>
+  <!-- 身体 -->
+  <ellipse cx="120" cy="140" rx="17" ry="44" fill="url(#body)" stroke="#9A64A6" stroke-width="4"/>
+  <circle cx="120" cy="106" r="22" fill="url(#body)" stroke="#9A64A6" stroke-width="4"/>
+<g transform="translate(120 106) scale(0.62)">
+  <circle cx="-20" cy="-4" r="5.5" fill="#4A2B2A"/>
+  <circle cx="20" cy="-4" r="5.5" fill="#4A2B2A"/>
+  <circle cx="-21.6" cy="-6" r="2" fill="#fff"/>
+  <circle cx="18.4" cy="-6" r="2" fill="#fff"/>
+  <ellipse cx="-34" cy="8" rx="7.5" ry="4.5" fill="#FF9EA8" opacity=".65"/>
+  <ellipse cx="34" cy="8" rx="7.5" ry="4.5" fill="#FF9EA8" opacity=".65"/>
+  <path d="M-11 8 Q0 17.6 11 8" fill="none" stroke="#8C3B3C" stroke-width="3.6" stroke-linecap="round"/>
+</g>
+</svg>

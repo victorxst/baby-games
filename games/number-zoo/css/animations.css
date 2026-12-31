@@ -1,0 +1,68 @@
+/* =====================================================================
+   数字动物乐园 · 动画（只用 transform / opacity，保证平板流畅）
+   ===================================================================== */
+@keyframes sunSpin { to { transform: rotate(360deg); } }
+@keyframes cloudDrift { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(18px); } }
+@keyframes twinkleStar { 0%, 100% { opacity: .45; transform: scale(.9); } 50% { opacity: 1; transform: scale(1.16); } }
+@keyframes playPulse {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-50%, -50%) scale(1.06); }
+}
+@keyframes homeBounce {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50% { transform: translateY(-12px) rotate(1.5deg); }
+}
+@keyframes animalHop {
+  0% { transform: translateY(0) scale(1); }
+  35% { transform: translateY(-24px) scale(1.08) rotate(-4deg); }
+  70% { transform: translateY(0) scale(.96) rotate(2deg); }
+  100% { transform: translateY(0) scale(1); }
+}
+@keyframes tileTap {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.09) translateY(-8px) rotate(-2deg); }
+  62% { transform: scale(.98) translateY(2px) rotate(1deg); }
+  100% { transform: scale(1); }
+}
+@keyframes iconHop {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  40% { transform: translateY(-12px) rotate(-12deg) scale(1.16); }
+}
+@keyframes iconHopPortrait {
+  0%, 100% { transform: translateY(50%) rotate(0); }
+  40% { transform: translateY(35%) rotate(-12deg) scale(1.16); }
+}
+@keyframes showDigitPop {
+  0% { transform: scale(.55) translateY(24px); opacity: 0; }
+  55% { transform: scale(1.14) translateY(-6px); opacity: 1; }
+  78% { transform: scale(.96) translateY(2px); }
+  100% { transform: scale(1); }
+}
+@keyframes itemHop {
+  0% { transform: translateY(46px) scale(.35) rotate(-14deg); opacity: 0; }
+  58% { transform: translateY(-8px) scale(1.12) rotate(5deg); opacity: 1; }
+  82% { transform: translateY(2px) scale(.96); }
+  100% { transform: translateY(0) scale(1); }
+}
+@keyframes itemWiggle {
+  0%, 100% { transform: rotate(-5deg) translateY(0); }
+  50% { transform: rotate(5deg) translateY(-4px); }
+}
+@keyframes bubbleFloat {
+  0% { transform: translate(-50%, calc(-50% - 7px)) rotate(-3deg); }
+  100% { transform: translate(-50%, calc(-50% + 7px)) rotate(3deg); }
+}
+@keyframes bubbleAppear {
+  0% { transform: translate(-50%, -50%) scale(.2); opacity: 0; }
+  65% { transform: translate(-50%, -50%) scale(1.12); opacity: 1; }
+  100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+}
+@keyframes bubblePop {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+  45% { transform: translate(-50%, -50%) scale(1.35); opacity: .85; }
+  100% { transform: translate(-50%, -50%) scale(1.7); opacity: 0; }
+}
+@keyframes particleFly {
+  0% { transform: translate(0, 0) scale(.6) rotate(0); opacity: 1; }
+  100% { transform: translate(var(--dx), var(--dy)) scale(1.15) rotate(var(--rot)); opacity: 0; }
+}
