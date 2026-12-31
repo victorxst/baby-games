@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img">
+<defs>
+  <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#5B6B7C" stop-opacity=".24"/>
+    <stop offset="100%" stop-color="#5B6B7C" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+
+  <radialGradient id="nose" cx="35%" cy="28%" r="72%">
+    <stop offset="0%" stop-color="#FFD0CC"/><stop offset="55%" stop-color="#FF9FA8"/><stop offset="100%" stop-color="#EB7286"/>
+  </radialGradient>
+
+</defs>
+<ellipse cx="120" cy="214" rx="76" ry="13" fill="url(#shadow)"/>
+
+  <path d="M120 44 C120 26 132 20 142 26" fill="none" stroke="#E89AA0" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+  <path d="M120 48 C96 48 64 84 56 126 C48 170 76 198 120 198 C164 198 192 170 184 126 C176 84 144 48 120 48Z"
+        fill="url(#nose)" stroke="#D96A7E" stroke-width="4.5"/>
+  <path d="M72 118 C66 142 74 166 90 178" fill="none" stroke="#FFE3DE" stroke-width="9" stroke-linecap="round" opacity=".55"/>
+  <ellipse cx="96" cy="92" rx="15" ry="26" transform="rotate(-22 96 92)" fill="url(#shine)" opacity=".85"/>
+  <ellipse cx="86" cy="158" rx="16" ry="11" transform="rotate(18 86 158)" fill="#C24E68" stroke="#A93D57" stroke-width="3"/>
+  <ellipse cx="154" cy="158" rx="16" ry="11" transform="rotate(-18 154 158)" fill="#C24E68" stroke="#A93D57" stroke-width="3"/>
+  <ellipse cx="82" cy="154" rx="5" ry="3" fill="#8E3149" opacity=".6"/>
+  <ellipse cx="150" cy="154" rx="5" ry="3" fill="#8E3149" opacity=".6"/>
+  <path d="M106 126 Q120 138 134 126" fill="none" stroke="#D25E77" stroke-width="3.2" stroke-linecap="round" opacity=".7"/>
+  <path d="M40 62l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#FFD86B"/>
+  <path d="M196 78l2.4 6.6 6.6 2.4-6.6 2.4-2.4 6.6-2.4-6.6-6.6-2.4 6.6-2.4Z" fill="#8BD8FF"/>
+
+</svg>

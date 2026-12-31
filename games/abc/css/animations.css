@@ -1,0 +1,139 @@
+/* =====================================================================
+   ABC 快乐乐园 · 动画集合
+   所有动画柔和、自然，适合 2 岁宝宝观看
+   ===================================================================== */
+
+/* 首页背景装饰 */
+@keyframes cloudDrift {
+  0%, 100% { transform: translateX(0) translateY(0); }
+  50%      { transform: translateX(18px) translateY(-6px); }
+}
+@keyframes sunSpin { to { transform: rotate(360deg); } }
+@keyframes twinkleStar {
+  0%, 100% { opacity: .45; transform: scale(.85) rotate(0); }
+  50%      { opacity: 1; transform: scale(1.2) rotate(18deg); }
+}
+@keyframes playPulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 12px 0 #E9A722, 0 22px 38px rgba(230, 150, 20, .34), 0 0 0 0 rgba(255, 214, 92, .5); }
+  50%      { transform: scale(1.045); box-shadow: 0 14px 0 #E9A722, 0 26px 44px rgba(230, 150, 20, .40), 0 0 0 22px rgba(255, 214, 92, 0); }
+}
+
+/* 首页字母角色 */
+@keyframes homeBounce {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50%      { transform: translateY(-18px) rotate(2deg); }
+}
+@keyframes homeWave {
+  0%, 100% { transform: rotate(-3deg); }
+  50%      { transform: rotate(3deg); }
+}
+
+/* 字母初次出现：从小到大弹跳 */
+@keyframes popBounce {
+  0%   { opacity: 0; transform: translateY(42px) scale(.25) rotate(-8deg); }
+  55%  { opacity: 1; transform: translateY(-16px) scale(1.16) rotate(3deg); }
+  76%  { transform: translateY(4px) scale(.95) rotate(-2deg); }
+  100% { opacity: 1; transform: translateY(0) scale(1) rotate(0); }
+}
+
+/* 待机：轻轻上下浮动 */
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-10px); }
+}
+
+/* 点击：放大 + 跳跃 */
+@keyframes tapJump {
+  0%   { transform: translateY(0) scale(1, 1); }
+  16%  { transform: translateY(5px) scale(1.14, .86); }
+  44%  { transform: translateY(-58px) scale(.94, 1.12) rotate(-4deg); }
+  70%  { transform: translateY(2px) scale(1.08, .93) rotate(2deg); }
+  100% { transform: translateY(0) scale(1, 1) rotate(0); }
+}
+
+/* 连续点击：开心摇摆 + 转圈 */
+@keyframes happySpin {
+  0%   { transform: translateY(0) scale(1) rotate(0); }
+  14%  { transform: translateY(-36px) scale(1.16, .92) rotate(-14deg); }
+  30%  { transform: translateY(-52px) scale(1) rotate(16deg); }
+  48%  { transform: translateY(-28px) scale(1.08) rotate(190deg); }
+  70%  { transform: translateY(0) scale(.94, 1.06) rotate(344deg); }
+  85%  { transform: translateY(-10px) scale(1.04) rotate(360deg); }
+  100% { transform: translateY(0) scale(1) rotate(360deg); }
+}
+
+/* 物品点击：跳起来 + 旋转 */
+@keyframes objectJumpSpin {
+  0%   { transform: translateY(0) scale(1) rotate(0); }
+  18%  { transform: translateY(6px) scale(1.12, .88); }
+  48%  { transform: translateY(-48px) scale(1.06) rotate(170deg); }
+  76%  { transform: translateY(0) scale(.94, 1.06) rotate(350deg); }
+  100% { transform: translateY(0) scale(1) rotate(360deg); }
+}
+
+/* 长时间不操作：眨眼、挥手 */
+@keyframes blinkEye {
+  0%, 43%, 49%, 100% { transform: scaleY(1); }
+  46%                { transform: scaleY(.08); }
+}
+@keyframes waveHand {
+  0%, 100% { transform: rotate(0); }
+  25%      { transform: rotate(-24deg); }
+  55%      { transform: rotate(16deg); }
+  80%      { transform: rotate(-12deg); }
+}
+
+/* 切换滑动 */
+@keyframes slideOutLeft {
+  from { opacity: 1; transform: translateX(0); }
+  to   { opacity: 0; transform: translateX(-42%) scale(.94); }
+}
+@keyframes slideOutRight {
+  from { opacity: 1; transform: translateX(0); }
+  to   { opacity: 0; transform: translateX(42%) scale(.94); }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(52%) scale(.94); }
+  to   { opacity: 1; transform: translateX(0) scale(1); }
+}
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-52%) scale(.94); }
+  to   { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+/* 星星小爆炸 */
+@keyframes starFly {
+  0%   { opacity: 1; transform: translate(-50%, -50%) scale(.4) rotate(0); }
+  35%  { opacity: 1; transform: translate(calc(-50% + var(--dx) * .6), calc(-50% + var(--dy) * .6)) scale(1.15) rotate(calc(var(--rot) * .5)); }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy) + 26px)) scale(.3) rotate(var(--rot)); }
+}
+
+/* 表达动画 applied classes */
+.is-pop        { animation: popBounce .92s cubic-bezier(.22, 1.35, .36, 1) both; }
+.is-jump       { animation: tapJump .72s cubic-bezier(.25, .9, .35, 1) both; }
+.is-spin       { animation: happySpin 1.08s cubic-bezier(.3, .85, .35, 1) both; }
+.is-jump-spin  { animation: objectJumpSpin .94s cubic-bezier(.25, .9, .35, 1) both; }
+.is-idle       { animation: gentleFloat 3.4s ease-in-out infinite; }
+.is-idle .eye  { animation: blinkEye 5.4s ease-in-out infinite; }
+.is-idle .arm-right { animation: waveHand 4.6s ease-in-out infinite; }
+.is-idle .arm-left  { animation: waveHand 4.6s ease-in-out infinite .6s; }
+.is-idle .buddy-svg { animation: homeWave 4s ease-in-out infinite; }
+
+.slide-out-left  { animation: slideOutLeft .30s ease-in forwards; }
+.slide-out-right { animation: slideOutRight .30s ease-in forwards; }
+.slide-in-right  { animation: slideInRight .42s cubic-bezier(.22, 1.25, .36, 1) both; }
+.slide-in-left   { animation: slideInLeft .42s cubic-bezier(.22, 1.25, .36, 1) both; }
+
+.star-particle {
+  position: absolute;
+  width: 14px; height: 14px;
+  border-radius: 4px;
+  pointer-events: none;
+  clip-path: polygon(50% 0%, 62% 36%, 100% 50%, 62% 64%, 50% 100%, 38% 64%, 0% 50%, 38% 36%);
+  animation: starFly .88s cubic-bezier(.2, .7, .3, 1) forwards;
+  filter: drop-shadow(0 2px 3px rgba(0,0,0,.12));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}

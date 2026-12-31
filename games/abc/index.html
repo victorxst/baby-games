@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#8CD9FF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="ABC 快乐乐园 · 2岁宝宝英式英语字母启蒙互动玩具">
+<title>ABC 快乐乐园 · My Little ABC World</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<!-- 公共背景：天空、彩虹、太阳、云朵、草地 -->
+<div class="scenery" aria-hidden="true">
+  <svg class="s-rainbow" viewBox="0 0 320 200" fill="none" stroke-width="17" stroke-linecap="round">
+    <path d="M20 190a140 140 0 0 1 280 0" stroke="#FF9E9E"/>
+    <path d="M40 190a120 120 0 0 1 240 0" stroke="#FFD98E"/>
+    <path d="M60 190a100 100 0 0 1 200 0" stroke="#A6E6B8"/>
+    <path d="M80 190a80 80 0 0 1 160 0" stroke="#9CD6FF"/>
+    <path d="M100 190a60 60 0 0 1 120 0" stroke="#CDB6FF"/>
+  </svg>
+
+  <svg class="s-sun" viewBox="0 0 140 140">
+    <g stroke="#FFD35C" stroke-width="8" stroke-linecap="round">
+      <path d="M70 8v16M70 116v16M8 70h16M116 70h16M25 25l11 11M104 104l11 11M115 25l-11 11M36 104l-11 11"/>
+    </g>
+    <circle cx="70" cy="70" r="36" fill="#FFE27A" stroke="#FFC948" stroke-width="3"/>
+    <circle cx="58" cy="65" r="3.8" fill="#E39B38"/><circle cx="82" cy="65" r="3.8" fill="#E39B38"/>
+    <ellipse cx="49" cy="76" rx="6" ry="3.6" fill="#FF9C96" opacity=".65"/>
+    <ellipse cx="91" cy="76" rx="6" ry="3.6" fill="#FF9C96" opacity=".65"/>
+    <path d="M60 80q10 10 20 0" stroke="#E39B38" stroke-width="3.8" fill="none" stroke-linecap="round"/>
+  </svg>
+
+  <svg class="s-cloud-1" viewBox="0 0 220 120"><path d="M36 102h146a32 32 0 0 0 5-64 46 46 0 0 0-87-13 35 35 0 0 0-64 26A26 26 0 0 0 36 102Z" fill="#FFFFFF"/></svg>
+  <svg class="s-cloud-2" viewBox="0 0 220 120"><path d="M36 102h146a32 32 0 0 0 5-64 46 46 0 0 0-87-13 35 35 0 0 0-64 26A26 26 0 0 0 36 102Z" fill="#FFFFFF"/></svg>
+  <svg class="s-cloud-3" viewBox="0 0 220 120"><path d="M36 102h146a32 32 0 0 0 5-64 46 46 0 0 0-87-13 35 35 0 0 0-64 26A26 26 0 0 0 36 102Z" fill="#FFFFFF"/></svg>
+
+  <svg class="s-sparkle" style="top:16%;left:40%;width:22px" viewBox="0 0 32 32"><path d="M16 2l3.5 10.5L30 16l-10.5 3.5L16 30l-3.5-10.5L2 16l10.5-3.5Z" fill="#FFE07A"/></svg>
+  <svg class="s-sparkle d2" style="top:32%;left:82%;width:18px" viewBox="0 0 32 32"><path d="M16 2l3.5 10.5L30 16l-10.5 3.5L16 30l-3.5-10.5L2 16l10.5-3.5Z" fill="#FFF2B8"/></svg>
+  <svg class="s-sparkle d3" style="top:58%;left:18%;width:16px" viewBox="0 0 32 32"><path d="M16 2l3.5 10.5L30 16l-10.5 3.5L16 30l-3.5-10.5L2 16l10.5-3.5Z" fill="#FFFFFF"/></svg>
+
+  <svg class="s-grass" viewBox="0 0 1200 220" preserveAspectRatio="none">
+    <path d="M0 70 Q180 12 380 62 T780 52 T1200 68 L1200 220 L0 220 Z" fill="#A6E48A"/>
+    <path d="M0 96 Q240 46 500 92 T980 78 T1200 96 L1200 220 L0 220 Z" fill="#7FD16E"/>
+    <g fill="#FFF5F7">
+      <circle cx="120" cy="150" r="8"/><circle cx="132" cy="150" r="8"/><circle cx="120" cy="138" r="8"/><circle cx="132" cy="138" r="8"/><circle cx="126" cy="144" r="5" fill="#FFD66B"/>
+      <circle cx="1040" cy="168" r="8"/><circle cx="1052" cy="168" r="8"/><circle cx="1040" cy="156" r="8"/><circle cx="1052" cy="156" r="8"/><circle cx="1046" cy="162" r="5" fill="#FFD66B"/>
+    </g>
+    <g fill="#FFE07A">
+      <circle cx="330" cy="176" r="6"/><circle cx="640" cy="190" r="6"/><circle cx="880" cy="166" r="6"/><circle cx="1140" cy="186" r="6"/>
+    </g>
+  </svg>
+</div>
+
+<!-- 页面 1：游戏首页 -->
+<section class="view active" id="homeView" aria-label="ABC 快乐乐园首页">
+  <h1 class="home-title"><span class="t-abc">ABC</span> 快乐乐园</h1>
+  <button class="play-btn" id="playBtn" type="button" aria-label="开始玩">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M26 14 L88 50 L26 86 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+    </svg>
+  </button>
+  <div class="home-heroes" id="homeHeroes" aria-hidden="true"></div>
+</section>
+
+<!-- 页面 2：字母互动页 -->
+<section class="view" id="playView" aria-label="字母互动页面">
+  <div class="top-bar">
+    <button class="icon-btn" id="backBtn" type="button" aria-label="返回首页">
+      <svg viewBox="0 0 32 32" fill="none" stroke="#FF8566" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M19 6 L9 16 L19 26"/><path d="M9 16h16"/>
+      </svg>
+    </button>
+    <div class="top-right">
+      <button class="icon-btn" id="soundBtn" type="button" aria-label="关闭声音" aria-pressed="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="#56A8E0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 12h5l7-6v20l-7-6H4z" fill="currentColor" stroke="none"/>
+          <path class="sound-wave" d="M21 11a7 7 0 0 1 0 10M25 7a12 12 0 0 1 0 18"/>
+          <path class="sound-off" d="M21 12l7 8M28 12l-7 8" style="display:none"/>
+        </svg>
+      </button>
+      <button class="icon-btn" id="fullBtn" type="button" aria-label="全屏">
+        <svg viewBox="0 0 32 32" fill="none" stroke="#56A8E0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path class="fs-enter" d="M5 12V5h7M20 5h7v7M27 20v7h-7M12 27H5v-7"/>
+          <path class="fs-exit" d="M12 5v7H5M20 5v7h7M27 20h-7v7M5 20h7v7" style="display:none"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="stage-wrap">
+    <div class="stage-inner" id="stageInner">
+      <div class="letter-zone" id="letterZone" role="button" tabindex="0" aria-label="点一点字母，听发音">
+        <div class="letter-character" id="letterCharacter"></div>
+        <div class="letter-buddy" id="letterBuddy"></div>
+      </div>
+      <div class="object-zone" id="objectZone" role="button" tabindex="0" aria-label="点一点图片，听单词">
+        <div class="object-bubble" id="objectBubble">
+          <img class="object-img" id="objectImg" alt="" draggable="false">
+        </div>
+        <div class="word-label" id="wordLabel"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="nav-btn prev" id="prevBtn" type="button" aria-label="上一个字母">
+      <svg viewBox="0 0 32 32" fill="none" stroke="#56A8E0" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M13 6 L3 16 L13 26"/>
+      </svg>
+    </button>
+    <button class="nav-btn next" id="nextBtn" type="button" aria-label="下一个字母">
+      <svg viewBox="0 0 32 32" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M19 6 L29 16 L19 26"/>
+      </svg>
+    </button>
+  </div>
+</section>
+
+<div class="fx-layer" id="fxLayer" aria-hidden="true"></div>
+
+<script src="js/alphabet-data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/animation.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

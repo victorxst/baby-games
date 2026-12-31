@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img">
+<defs>
+  <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#5B6B7C" stop-opacity=".24"/>
+    <stop offset="100%" stop-color="#5B6B7C" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+
+  <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF8E7A"/><stop offset="100%" stop-color="#DD514A"/>
+  </linearGradient>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF8E6"/><stop offset="100%" stop-color="#F5E3C3"/>
+  </linearGradient>
+  <linearGradient id="door" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#87D0FF"/><stop offset="100%" stop-color="#4A9EE6"/>
+  </linearGradient>
+
+</defs>
+<ellipse cx="120" cy="214" rx="76" ry="13" fill="url(#shadow)"/>
+
+  <rect x="158" y="52" width="24" height="52" rx="4" fill="#E9A07E" stroke="#C67455" stroke-width="3.5"/>
+  <rect x="153" y="46" width="34" height="10" rx="4" fill="#FF9F88" stroke="#C67455" stroke-width="3"/>
+  <rect x="54" y="106" width="132" height="100" rx="8" fill="url(#wall)" stroke="#D9B88C" stroke-width="4"/>
+  <path d="M36 112 L120 44 L204 112 Z" fill="url(#roof)" stroke="#C2443D" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M52 108 L120 52" stroke="#FFB7A6" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+  <path d="M102 206 L102 152 C102 140 138 140 138 152 L138 206 Z" fill="url(#door)" stroke="#357FBF" stroke-width="4"/>
+  <circle cx="128" cy="176" r="4" fill="#FFE07A"/>
+  <rect x="66" y="130" width="26" height="26" rx="5" fill="#CDEEFF" stroke="#69A9D6" stroke-width="3.5"/>
+  <path d="M79 130 L79 156 M66 143 L92 143" stroke="#69A9D6" stroke-width="2.5"/>
+  <rect x="148" y="130" width="26" height="26" rx="5" fill="#CDEEFF" stroke="#69A9D6" stroke-width="3.5"/>
+  <path d="M161 130 L161 156 M148 143 L174 143" stroke="#69A9D6" stroke-width="2.5"/>
+  <rect x="62" y="154" width="34" height="8" rx="4" fill="#E59A6E"/>
+  <circle cx="70" cy="151" r="6" fill="#FF8F9E"/><circle cx="82" cy="150" r="6" fill="#FFD86B"/><circle cx="92" cy="152" r="5" fill="#8ED8A0"/>
+  <path d="M86 206 Q120 222 154 206" fill="#D8EAD0"/>
+
+</svg>
