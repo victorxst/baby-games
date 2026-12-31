@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="雨伞">
+  
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M100 118 L100 164 Q100 180 84 176" fill="none" stroke="#8C7A86" stroke-width="7"/>
+  <path d="M26 118 A74 74 0 0 1 174 118 Z" fill="#FF9EB5"/>
+  <path d="M26 118 A74 74 0 0 1 100 44 L100 118 Z" fill="#9BD8FF"/>
+  <path d="M100 44 A74 74 0 0 1 174 118 L132 118 A32 32 0 0 0 100 82 Z" fill="#FFE27A"/>
+  <path d="M26 118 Q38 134 50 118 Q62 134 74 118 Q86 134 100 118 Q114 134 126 118 Q138 134 150 118 Q162 134 174 118" fill="none"/>
+  <g class="f">
+    <ellipse cx="89.9" cy="103.8" rx="5.4" ry="3.2" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="110.1" cy="103.8" rx="5.4" ry="3.2" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="95.0" cy="98.0" r="3.7" fill="#46353F"/>
+    <circle cx="105.0" cy="98.0" r="3.7" fill="#46353F"/>
+    <circle cx="93.7" cy="96.6" r="1.4" fill="#fff"/>
+    <circle cx="103.8" cy="96.6" r="1.4" fill="#fff"/>
+    <path d="M93.5 107.4 Q100.0 114.6 106.5 107.4" fill="none" stroke="#5B4A54" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

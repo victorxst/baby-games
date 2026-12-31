@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#FFF9E6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="字母消消乐 · 2岁宝宝英式英语字母配对启蒙小游戏，26种专属可爱动画，离线可玩">
+<title>字母消消乐 · Alphabet Pop</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<!-- 柔和静态背景：少量云朵、星星、小太阳 -->
+<div class="scenery" aria-hidden="true">
+  <svg class="s-sun" viewBox="0 0 140 140">
+    <g stroke="#FFD35C" stroke-width="8" stroke-linecap="round">
+      <path d="M70 8v16M70 116v16M8 70h16M116 70h16M25 25l11 11M104 104l11 11M115 25l-11 11M36 104l-11 11"/>
+    </g>
+    <circle cx="70" cy="70" r="36" fill="#FFE27A" stroke="#FFC948" stroke-width="3"/>
+    <circle cx="58" cy="65" r="3.8" fill="#E39B38"/><circle cx="82" cy="65" r="3.8" fill="#E39B38"/>
+    <ellipse cx="49" cy="76" rx="6" ry="3.6" fill="#FF9C96" opacity=".65"/>
+    <ellipse cx="91" cy="76" rx="6" ry="3.6" fill="#FF9C96" opacity=".65"/>
+    <path d="M60 80q10 10 20 0" stroke="#E39B38" stroke-width="3.8" fill="none" stroke-linecap="round"/>
+  </svg>
+  <svg class="s-cloud-1" viewBox="0 0 220 120"><path d="M36 102h146a32 32 0 0 0 5-64 46 46 0 0 0-87-13 35 35 0 0 0-64 26A26 26 0 0 0 36 102Z" fill="#FFFFFF"/></svg>
+  <svg class="s-cloud-2" viewBox="0 0 220 120"><path d="M36 102h146a32 32 0 0 0 5-64 46 46 0 0 0-87-13 35 35 0 0 0-64 26A26 26 0 0 0 36 102Z" fill="#FFFFFF"/></svg>
+  <svg class="s-star-1" viewBox="0 0 32 32"><path d="M16 2l3.5 10.5L30 16l-10.5 3.5L16 30l-3.5-10.5L2 16l10.5-3.5Z" fill="#FFD15C"/></svg>
+  <svg class="s-star-2" viewBox="0 0 32 32"><path d="M16 2l3.5 10.5L30 16l-10.5 3.5L16 30l-3.5-10.5L2 16l10.5-3.5Z" fill="#FFB8A0"/></svg>
+  <svg class="s-star-3" viewBox="0 0 32 32"><path d="M16 2l3.5 10.5L30 16l-10.5 3.5L16 30l-3.5-10.5L2 16l10.5-3.5Z" fill="#8CD9FF"/></svg>
+</div>
+
+<!-- 顶部：返回、游戏名称、声音开关与全屏 -->
+<header class="top-bar">
+  <div class="top-left">
+    <a class="icon-btn back" href="../index.html" type="button" aria-label="返回宝宝乐园">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M19 6 L9 16 L19 26"/><path d="M9 16h16"/>
+      </svg>
+    </a>
+    <h1 class="game-title">字母<span class="t-pop">消消乐</span></h1>
+  </div>
+  <div class="top-right">
+    <button class="icon-btn" id="soundBtn" type="button" aria-label="关闭声音" aria-pressed="true">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 12h5l7-6v20l-7-6H4z" fill="currentColor" stroke="none"/>
+        <path class="sound-wave" d="M21 11a7 7 0 0 1 0 10M25 7a12 12 0 0 1 0 18"/>
+        <path class="sound-off" d="M21 12l7 8M28 12l-7 8" style="display:none"/>
+      </svg>
+    </button>
+    <button class="icon-btn" id="fullBtn" type="button" aria-label="全屏">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path class="fs-enter" d="M5 12V5h7M20 5h7v7M27 20v7h-7M12 27H5v-7"/>
+        <path class="fs-exit" d="M12 5v7H5M20 5v7h7M27 20h-7v7M5 20h7v7" style="display:none"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<!-- 中间：10 张字母卡片（横屏 5×2，竖屏 2×5） -->
+<main class="board-wrap">
+  <div class="board" id="board" role="group" aria-label="字母卡片"></div>
+</main>
+
+<!-- 底部：只保留重新开始按钮 -->
+<footer class="footer-bar">
+  <button class="restart-btn" id="restartBtn" type="button">
+    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M26 12A11 11 0 1 0 27 18"/>
+      <path d="M27 5v8h-8"/>
+    </svg>
+    重新开始
+  </button>
+</footer>
+
+<div class="fx-layer" id="fxLayer" aria-hidden="true"></div>
+
+<!-- 初次进入的大开始按钮：初始化浏览器音频，无复杂菜单 -->
+<div class="start-overlay show" id="startOverlay" role="dialog" aria-label="开始游戏">
+  <div class="start-panel">
+    <svg class="start-hero" viewBox="0 0 200 200" aria-hidden="true">
+      <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M96 96 C58 42 18 48 28 88 C34 112 66 118 96 104 Z" fill="#FFB3D1"/>
+        <path d="M96 108 C58 118 30 140 46 160 C64 178 90 148 98 118 Z" fill="#FFD0E4"/>
+        <path d="M104 96 C142 42 182 48 172 88 C166 112 134 118 104 104 Z" fill="#FFB3D1"/>
+        <path d="M104 108 C142 118 170 140 154 160 C136 178 110 148 102 118 Z" fill="#FFD0E4"/>
+        <circle cx="56" cy="82" r="8" fill="#FFF3B0" stroke="none"/>
+        <circle cx="144" cy="82" r="8" fill="#FFF3B0" stroke="none"/>
+        <path d="M92 66 Q84 42 72 38M108 66 Q116 42 128 38" fill="none"/>
+        <circle cx="72" cy="37" r="5" fill="#FFD35C"/>
+        <circle cx="128" cy="37" r="5" fill="#FFD35C"/>
+        <ellipse cx="100" cy="108" rx="14" ry="40" fill="#FFE29E"/>
+        <circle cx="94" cy="88" r="5" fill="#46353F"/><circle cx="106" cy="88" r="5" fill="#46353F"/>
+        <path d="M94 102 Q100 110 106 102" fill="none" stroke="#5B4A54" stroke-width="3"/>
+      </g>
+    </svg>
+    <h2 class="start-title">字母消消乐</h2>
+    <p class="start-sub">点一点，找一样</p>
+    <button class="play-btn" id="startBtn" type="button" aria-label="开始玩">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M26 14 L88 50 L26 86 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<!-- 全部消除后的庆祝画面：没有成绩单、积分或统计 -->
+<div class="celebrate-overlay" id="celebrateOverlay" role="dialog" aria-label="太棒啦">
+  <div class="celebrate-pieces" id="celebratePieces" aria-hidden="true"></div>
+  <div class="celebrate-panel">
+    <svg class="celebrate-sun" viewBox="0 0 140 140" aria-hidden="true">
+      <g stroke="#FFD35C" stroke-width="8" stroke-linecap="round">
+        <path d="M70 8v16M70 116v16M8 70h16M116 70h16M25 25l11 11M104 104l11 11M115 25l-11 11M36 104l-11 11"/>
+      </g>
+      <circle cx="70" cy="70" r="36" fill="#FFE27A" stroke="#FFC948" stroke-width="3"/>
+      <circle cx="58" cy="65" r="3.8" fill="#E39B38"/><circle cx="82" cy="65" r="3.8" fill="#E39B38"/>
+      <ellipse cx="49" cy="76" rx="6" ry="3.6" fill="#FF9C96" opacity=".65"/>
+      <ellipse cx="91" cy="76" rx="6" ry="3.6" fill="#FF9C96" opacity=".65"/>
+      <path d="M60 80q10 10 20 0" stroke="#E39B38" stroke-width="3.8" fill="none" stroke-linecap="round"/>
+    </svg>
+    <p class="celebrate-en">Well done!</p>
+    <p class="celebrate-mid">You did it!</p>
+    <p class="celebrate-zh">太棒啦！</p>
+    <button class="again-btn" id="againBtn" type="button">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M26 12A11 11 0 1 0 27 18"/>
+        <path d="M27 5v8h-8"/>
+      </svg>
+      再玩一次
+    </button>
+  </div>
+</div>
+
+<script src="js/letter-data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

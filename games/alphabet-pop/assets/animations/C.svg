@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="小鸡出壳">
+  
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M46 128 C46 164 72 178 100 178 C128 178 154 164 154 128 Z" fill="#FFF6E0"/>
+  <path d="M46 128 L62 140 L78 126 L94 142 L110 126 L126 140 L142 126 L154 136" fill="none"/>
+  <circle cx="100" cy="98" r="42" fill="#FFE27A"/>
+  <path d="M96 56 Q100 42 112 44" fill="none" stroke="#F2A93B" stroke-width="4"/>
+  <path d="M84 58 Q90 46 100 48" fill="none" stroke="#F2A93B" stroke-width="4"/>
+  <path d="M140 100 L158 106 L140 114 Z" fill="#FFA64D"/>
+  <g class="f">
+    <ellipse cx="83.4" cy="103.4" rx="6.9" ry="4.1" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="116.6" cy="103.4" rx="6.9" ry="4.1" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="90.8" cy="96.0" r="4.8" fill="#46353F"/>
+    <circle cx="109.2" cy="96.0" r="4.8" fill="#46353F"/>
+    <circle cx="89.2" cy="94.2" r="1.8" fill="#fff"/>
+    <circle cx="107.6" cy="94.2" r="1.8" fill="#fff"/>
+    <path d="M93.6 108.9 Q100.0 117.2 106.4 108.9 Z" fill="#FF8E9B" stroke="#5B4A54" stroke-width="1.8"/>
+  </g>
+  </g>
+</svg>

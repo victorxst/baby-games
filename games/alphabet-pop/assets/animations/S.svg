@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="星星">
+  
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M100 24 L119 70 L169 76 L132 110 L142 160 L100 136 L58 160 L68 110 L31 76 L81 70 Z" fill="#FFE27A"/>
+  <g class="f">
+    <ellipse cx="80.0" cy="108.0" rx="7.5" ry="4.5" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="120.0" cy="108.0" rx="7.5" ry="4.5" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="89.0" cy="100.0" r="5.2" fill="#46353F"/>
+    <circle cx="111.0" cy="100.0" r="5.2" fill="#46353F"/>
+    <circle cx="87.3" cy="98.0" r="2.0" fill="#fff"/>
+    <circle cx="109.3" cy="98.0" r="2.0" fill="#fff"/>
+    <path d="M91.0 113.0 Q100.0 123.0 109.0 113.0" fill="none" stroke="#5B4A54" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

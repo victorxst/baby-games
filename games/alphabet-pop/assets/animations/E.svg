@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="彩虹星星">
+  <style>.st1,.st2,.st3{animation:tw .9s ease-in-out infinite alternate;transform-origin:center}.st2{animation-delay:.2s}.st3{animation-delay:.4s}@keyframes tw{from{transform:scale(.85) rotate(-10deg)}to{transform:scale(1.15) rotate(10deg)}}</style>
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M26 152 A74 74 0 0 1 174 152" fill="none" stroke="#FF9E9E" stroke-width="15"/>
+  <path d="M41 152 A59 59 0 0 1 159 152" fill="none" stroke="#FFD98E" stroke-width="15"/>
+  <path d="M56 152 A44 44 0 0 1 144 152" fill="none" stroke="#A6E6B8" stroke-width="15"/>
+  <path d="M71 152 A29 29 0 0 1 129 152" fill="none" stroke="#9CD6FF" stroke-width="15"/>
+  <g class="st1"><path d="M100 36 L106 52 L122 58 L106 64 L100 80 L94 64 L78 58 L94 52 Z" fill="#FFE27A"/></g>
+  <g class="st2"><path d="M36 108 L39 117 L48 120 L39 123 L36 132 L33 123 L24 120 L33 117 Z" fill="#FFE27A"/></g>
+  <g class="st3"><path d="M164 108 L167 117 L176 120 L167 123 L164 132 L161 123 L152 120 L161 117 Z" fill="#FFE27A"/></g>
+  <g class="f">
+    <ellipse cx="90.9" cy="127.6" rx="5.2" ry="3.1" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="109.1" cy="127.6" rx="5.2" ry="3.1" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="95.1" cy="122.0" r="3.6" fill="#46353F"/>
+    <circle cx="104.9" cy="122.0" r="3.6" fill="#46353F"/>
+    <circle cx="93.9" cy="120.6" r="1.4" fill="#fff"/>
+    <circle cx="103.7" cy="120.6" r="1.4" fill="#fff"/>
+    <path d="M93.7 131.1 Q100.0 138.1 106.3 131.1" fill="none" stroke="#5B4A54" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

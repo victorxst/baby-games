@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="企鹅">
+  <style>.fl{transform-origin:58px 108px;animation:pl .5s ease-in-out infinite alternate}.fr{transform-origin:142px 108px;animation:pr .5s ease-in-out infinite alternate}@keyframes pl{from{transform:rotate(-12deg)}to{transform:rotate(16deg)}}@keyframes pr{from{transform:rotate(12deg)}to{transform:rotate(-16deg)}}</style>
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M70 160 L58 178 L86 178 M130 160 L142 178 L114 178" fill="#FFB457"/>
+  <ellipse cx="100" cy="110" rx="46" ry="58" fill="#586C8C"/>
+  <ellipse cx="100" cy="122" rx="30" ry="40" fill="#FFF9F0" stroke="none"/>
+  <g class="fl"><path d="M56 106 Q30 124 44 144" fill="#586C8C"/></g>
+  <g class="fr"><path d="M144 106 Q170 124 156 144" fill="#586C8C"/></g>
+  <path d="M90 76 L100 88 L110 76 Z" fill="#FFB457"/>
+  <g class="f">
+    <ellipse cx="86.4" cy="100.8" rx="6.4" ry="3.8" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="113.6" cy="100.8" rx="6.4" ry="3.8" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="93.2" cy="94.0" r="4.4" fill="#46353F"/>
+    <circle cx="106.8" cy="94.0" r="4.4" fill="#46353F"/>
+    <circle cx="91.8" cy="92.3" r="1.7" fill="#fff"/>
+    <circle cx="105.4" cy="92.3" r="1.7" fill="#fff"/>
+    <path d="M92.3 105.0 Q100.0 113.5 107.7 105.0" fill="none" stroke="#5B4A54" stroke-width="2.7" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="冰淇淋">
+  
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M70 118 L100 180 L130 118 Z" fill="#F4C27E"/>
+  <path d="M80 134 L120 134M88 150 L112 150" stroke="#D69B56" stroke-width="3"/>
+  <circle cx="100" cy="104" r="36" fill="#FFD0E4"/>
+  <circle cx="80" cy="78" r="24" fill="#FFF3B8"/>
+  <circle cx="120" cy="78" r="24" fill="#B8E8FF"/>
+  <circle cx="100" cy="60" r="22" fill="#FFD0E4"/>
+  <circle cx="100" cy="38" r="9" fill="#FF7B8A"/>
+  <path d="M100 30 Q106 20 114 20" fill="none" stroke="#6BBF7A" stroke-width="3"/>
+  <g class="f">
+    <ellipse cx="85.5" cy="108.8" rx="6.4" ry="3.8" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="114.5" cy="108.8" rx="6.4" ry="3.8" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="92.3" cy="102.0" r="4.4" fill="#46353F"/>
+    <circle cx="107.7" cy="102.0" r="4.4" fill="#46353F"/>
+    <circle cx="90.9" cy="100.3" r="1.7" fill="#fff"/>
+    <circle cx="106.2" cy="100.3" r="1.7" fill="#fff"/>
+    <path d="M92.3 113.0 Q100.0 121.5 107.7 113.0" fill="none" stroke="#5B4A54" stroke-width="2.7" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

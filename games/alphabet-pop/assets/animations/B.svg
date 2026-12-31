@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="气球">
+  
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M100 146 Q108 166 96 184" fill="none" stroke="#8C7A86" stroke-width="3"/>
+  <path d="M90 152 L100 146 L110 152" fill="#FF8FA3"/>
+  <ellipse cx="100" cy="86" rx="52" ry="62" fill="#9BD8FF"/>
+  <path d="M78 44 Q66 64 70 88" fill="none" stroke="#fff" stroke-width="7" opacity=".8"/>
+  <g class="f">
+    <ellipse cx="76.9" cy="94.4" rx="7.9" ry="4.7" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="123.1" cy="94.4" rx="7.9" ry="4.7" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="87.4" cy="86.0" r="5.5" fill="#46353F"/>
+    <circle cx="112.6" cy="86.0" r="5.5" fill="#46353F"/>
+    <circle cx="85.6" cy="83.9" r="2.1" fill="#fff"/>
+    <circle cx="110.8" cy="83.9" r="2.1" fill="#fff"/>
+    <path d="M90.5 99.7 Q100.0 110.2 109.5 99.7" fill="none" stroke="#5B4A54" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

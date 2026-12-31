@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="风筝">
+  
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M100 148 Q120 166 100 178 Q80 190 100 196" fill="none" stroke="#FF8FA3" stroke-width="4"/>
+  <path d="M116 158 L132 152 L128 168 Z" fill="#FF8FA3"/>
+  <path d="M84 166 L68 160 L72 176 Z" fill="#FF8FA3"/>
+  <path d="M100 24 L148 82 L100 148 L52 82 Z" fill="#FFD35C"/>
+  <path d="M100 24 L100 148M52 82 L148 82" stroke="#FF9EB5" stroke-width="4" fill="none"/>
+  <g class="f">
+    <ellipse cx="86.4" cy="88.8" rx="6.4" ry="3.8" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="113.6" cy="88.8" rx="6.4" ry="3.8" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="93.2" cy="82.0" r="4.4" fill="#46353F"/>
+    <circle cx="106.8" cy="82.0" r="4.4" fill="#46353F"/>
+    <circle cx="91.8" cy="80.3" r="1.7" fill="#fff"/>
+    <circle cx="105.4" cy="80.3" r="1.7" fill="#fff"/>
+    <path d="M92.3 93.0 Q100.0 101.5 107.7 93.0" fill="none" stroke="#5B4A54" stroke-width="2.7" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="小鱼">
+  <style>.bub{animation:bb 1s ease-in-out infinite alternate}@keyframes bb{from{transform:translateY(4px)}to{transform:translateY(-6px)}}</style>
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <g class="bub"><circle cx="46" cy="62" r="7" fill="#B8E8FF"/><circle cx="32" cy="42" r="4" fill="#B8E8FF"/></g>
+  <path d="M142 100 L176 74 L176 126 Z" fill="#75C9FF"/>
+  <ellipse cx="100" cy="102" rx="52" ry="38" fill="#9BD8FF"/>
+  <path d="M96 68 Q110 50 124 68" fill="#75C9FF"/>
+  <path d="M98 138 Q110 154 124 138" fill="#75C9FF"/>
+  <path d="M62 88 Q82 78 96 88" fill="none" stroke="#fff" stroke-width="5" opacity=".7"/>
+  <g class="f">
+    <ellipse cx="70.4" cy="106.8" rx="6.4" ry="3.8" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="97.6" cy="106.8" rx="6.4" ry="3.8" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="77.2" cy="100.0" r="4.4" fill="#46353F"/>
+    <circle cx="90.8" cy="100.0" r="4.4" fill="#46353F"/>
+    <circle cx="75.8" cy="98.3" r="1.7" fill="#fff"/>
+    <circle cx="89.4" cy="98.3" r="1.7" fill="#fff"/>
+    <path d="M76.3 111.0 Q84.0 119.5 91.7 111.0" fill="none" stroke="#5B4A54" stroke-width="2.7" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

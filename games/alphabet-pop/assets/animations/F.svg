@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="小火箭">
+  <style>.flame{transform-origin:100px 146px;animation:flm .18s ease-in-out infinite alternate}@keyframes flm{from{transform:scaleY(.75)}to{transform:scaleY(1.2)}}</style>
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <g class="flame">
+    <path d="M84 146 Q100 184 116 146 Z" fill="#FF9C59"/>
+    <path d="M92 146 Q100 172 108 146 Z" fill="#FFE27A"/>
+  </g>
+  <path d="M72 126 L50 146 L72 146 Z" fill="#FF8FA3"/>
+  <path d="M128 126 L150 146 L128 146 Z" fill="#FF8FA3"/>
+  <path d="M100 24 C130 52 134 106 128 146 L72 146 C66 106 70 52 100 24 Z" fill="#FFF8F0"/>
+  <path d="M100 24 C116 40 124 58 127 78 L73 78 C76 58 84 40 100 24 Z" fill="#FF8FA3"/>
+  <circle cx="100" cy="104" r="21" fill="#9BD8FF"/>
+  <g class="f">
+    <ellipse cx="89.9" cy="109.8" rx="5.4" ry="3.2" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="110.1" cy="109.8" rx="5.4" ry="3.2" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="95.0" cy="104.0" r="3.7" fill="#46353F"/>
+    <circle cx="105.0" cy="104.0" r="3.7" fill="#46353F"/>
+    <circle cx="93.7" cy="102.6" r="1.4" fill="#fff"/>
+    <circle cx="103.8" cy="102.6" r="1.4" fill="#fff"/>
+    <path d="M93.5 113.4 Q100.0 120.6 106.5 113.4" fill="none" stroke="#5B4A54" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

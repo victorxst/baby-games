@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="章鱼">
+  <style>.arms{transform-origin:100px 120px;animation:oc .55s ease-in-out infinite alternate}@keyframes oc{from{transform:rotate(-6deg) scaleY(.95)}to{transform:rotate(6deg) scaleY(1.05)}}</style>
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <g class="arms">
+    <path d="M62 118 Q42 146 52 172M80 126 Q72 158 78 178M100 128 Q100 160 100 180M120 126 Q128 158 122 178M138 118 Q158 146 148 172" fill="none" stroke="#FFA8C5" stroke-width="12"/>
+  </g>
+  <ellipse cx="100" cy="92" rx="52" ry="50" fill="#FFBBD3"/>
+  <ellipse cx="82" cy="62" rx="12" ry="7" fill="#FFE3EE" stroke="none" transform="rotate(-25 82 62)"/>
+  <g class="f">
+    <ellipse cx="78.0" cy="100.0" rx="7.5" ry="4.5" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="122.0" cy="100.0" rx="7.5" ry="4.5" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="88.0" cy="92.0" r="5.2" fill="#46353F"/>
+    <circle cx="112.0" cy="92.0" r="5.2" fill="#46353F"/>
+    <circle cx="86.3" cy="90.0" r="2.0" fill="#fff"/>
+    <circle cx="110.3" cy="90.0" r="2.0" fill="#fff"/>
+    <path d="M91.0 105.0 Q100.0 115.0 109.0 105.0" fill="none" stroke="#5B4A54" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

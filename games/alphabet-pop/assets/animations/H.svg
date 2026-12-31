@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="爱心">
+  
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M100 164 C54 132 30 106 30 78 C30 52 50 38 72 38 C86 38 95 46 100 56 C105 46 114 38 128 38 C150 38 170 52 170 78 C170 106 146 132 100 164 Z" fill="#FF9EB5"/>
+  <path d="M58 62 Q66 50 80 52" fill="none" stroke="#fff" stroke-width="7" opacity=".7"/>
+  <g class="f">
+    <ellipse cx="74.8" cy="104.4" rx="7.9" ry="4.7" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="125.2" cy="104.4" rx="7.9" ry="4.7" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="86.3" cy="96.0" r="5.5" fill="#46353F"/>
+    <circle cx="113.7" cy="96.0" r="5.5" fill="#46353F"/>
+    <circle cx="84.6" cy="93.9" r="2.1" fill="#fff"/>
+    <circle cx="111.9" cy="93.9" r="2.1" fill="#fff"/>
+    <path d="M90.5 109.7 Q100.0 120.2 109.5 109.7" fill="none" stroke="#5B4A54" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

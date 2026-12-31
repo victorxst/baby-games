@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="蝴蝶">
+  <style>.wing-l{transform-origin:96px 104px;animation:fl 0.22s ease-in-out infinite alternate}.wing-r{transform-origin:104px 104px;animation:fr 0.22s ease-in-out infinite alternate}@keyframes fl{from{transform:scaleX(1)}to{transform:scaleX(.55)}}@keyframes fr{from{transform:scaleX(1)}to{transform:scaleX(.55)}}</style>
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <g class="wing wing-l">
+    <path d="M96 96 C58 42 18 48 28 88 C34 112 66 118 96 104 Z" fill="#FFB3D1"/>
+    <path d="M96 108 C58 118 30 140 46 160 C64 178 90 148 98 118 Z" fill="#FFD0E4"/>
+    <circle cx="56" cy="82" r="8" fill="#FFF3B0" stroke="none"/>
+    <circle cx="64" cy="140" r="6" fill="#FFF3B0" stroke="none"/>
+  </g>
+  <g class="wing wing-r">
+    <path d="M104 96 C142 42 182 48 172 88 C166 112 134 118 104 104 Z" fill="#FFB3D1"/>
+    <path d="M104 108 C142 118 170 140 154 160 C136 178 110 148 102 118 Z" fill="#FFD0E4"/>
+    <circle cx="144" cy="82" r="8" fill="#FFF3B0" stroke="none"/>
+    <circle cx="136" cy="140" r="6" fill="#FFF3B0" stroke="none"/>
+  </g>
+  <path d="M92 66 Q84 42 72 38M108 66 Q116 42 128 38" fill="none"/>
+  <circle cx="72" cy="37" r="5" fill="#FFD35C"/>
+  <circle cx="128" cy="37" r="5" fill="#FFD35C"/>
+  <ellipse cx="100" cy="108" rx="14" ry="40" fill="#FFE29E"/>
+  <g class="f">
+    <ellipse cx="89.9" cy="94.2" rx="5.9" ry="3.5" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="110.1" cy="94.2" rx="5.9" ry="3.5" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="95.3" cy="88.0" r="4.1" fill="#46353F"/>
+    <circle cx="104.7" cy="88.0" r="4.1" fill="#46353F"/>
+    <circle cx="94.0" cy="86.4" r="1.6" fill="#fff"/>
+    <circle cx="103.4" cy="86.4" r="1.6" fill="#fff"/>
+    <path d="M93.0 98.1 Q100.0 105.9 107.0 98.1" fill="none" stroke="#5B4A54" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="小恐龙">
+  
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M132 138 Q170 142 176 112 Q160 118 146 110" fill="#7CD9A0"/>
+  <path d="M62 128 A38 38 0 0 1 138 128 L138 156 A38 18 0 0 1 62 156 Z" fill="#7CD9A0"/>
+  <ellipse cx="100" cy="100" rx="36" ry="32" fill="#8EE4B0"/>
+  <path d="M78 70 L72 56 L90 66 L96 50 L108 64 L122 54 L120 72" fill="#FFD35C"/>
+  <rect x="78" y="152" width="16" height="22" rx="8" fill="#6ECB92"/>
+  <rect x="108" y="152" width="16" height="22" rx="8" fill="#6ECB92"/>
+  <ellipse cx="132" cy="102" rx="4" ry="3" fill="#fff" stroke="none"/>
+  <g class="f">
+    <ellipse cx="84.4" cy="102.8" rx="6.4" ry="3.8" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="111.6" cy="102.8" rx="6.4" ry="3.8" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="90.3" cy="96.0" r="4.4" fill="#46353F"/>
+    <circle cx="105.7" cy="96.0" r="4.4" fill="#46353F"/>
+    <circle cx="88.9" cy="94.3" r="1.7" fill="#fff"/>
+    <circle cx="104.2" cy="94.3" r="1.7" fill="#fff"/>
+    <path d="M90.3 107.0 Q98.0 115.5 105.7 107.0" fill="none" stroke="#5B4A54" stroke-width="2.7" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="小鸭游泳">
+  
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M24 156 Q60 144 100 156 T176 156" fill="none" stroke="#8CD9FF" stroke-width="7"/>
+  <path d="M40 172 Q80 162 120 172" fill="none" stroke="#B8E8FF" stroke-width="5"/>
+  <ellipse cx="102" cy="122" rx="48" ry="32" fill="#FFE27A"/>
+  <path d="M138 116 Q162 102 158 126 Q146 134 136 126" fill="#FFE27A"/>
+  <circle cx="76" cy="86" r="32" fill="#FFE27A"/>
+  <path d="M56 90 L34 98 L56 106 Z" fill="#FFA64D"/>
+  <g class="f">
+    <ellipse cx="68.0" cy="88.4" rx="6.0" ry="3.6" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="92.0" cy="88.4" rx="6.0" ry="3.6" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="73.6" cy="82.0" r="4.2" fill="#46353F"/>
+    <circle cx="86.4" cy="82.0" r="4.2" fill="#46353F"/>
+    <circle cx="72.2" cy="80.4" r="1.6" fill="#fff"/>
+    <circle cx="85.0" cy="80.4" r="1.6" fill="#fff"/>
+    <path d="M72.8 92.4 Q80.0 100.4 87.2 92.4" fill="none" stroke="#5B4A54" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

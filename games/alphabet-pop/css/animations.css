@@ -1,0 +1,355 @@
+/* =====================================================================
+   字母消消乐 · 26 个字母专属消除动画
+   每个字母对应一套独立整体运动（.fx-anim-A ~ .fx-anim-Z），
+   角色 SVG 内部还有各自的局部动作（扇翅膀、吐泡泡、晃触手等）。
+   动画幅度控制在卡片范围内，不遮挡其他未消除字母。
+   ===================================================================== */
+
+.fx-char {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  will-change: transform, opacity;
+  transform-origin: 50% 55%;
+}
+.fx-char img {
+  width: 86%;
+  height: 86%;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 6px 8px rgba(91, 74, 84, .16));
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+/* 统一时长：约 1.2 秒，动画结束角色淡出 */
+.fx-char[class*="fx-anim-"] {
+  animation-duration: 1.18s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+/* A · 蝴蝶飞舞：左右扑闪、轻盈上升 */
+.fx-anim-A { animation-name: fxButterfly; }
+@keyframes fxButterfly {
+  0%   { opacity: 0; transform: scale(.45) translateY(10%); }
+  18%  { opacity: 1; transform: scale(1.05) translateY(0) rotate(-7deg); }
+  42%  { transform: scale(1) translate(8%, -10%) rotate(8deg); }
+  68%  { transform: scale(.98) translate(-7%, -18%) rotate(-6deg); opacity: 1; }
+  100% { opacity: 0; transform: scale(.7) translate(4%, -26%) rotate(4deg); }
+}
+
+/* B · 气球升空：摇摇晃晃飘上去 */
+.fx-anim-B { animation-name: fxBalloon; }
+@keyframes fxBalloon {
+  0%   { opacity: 0; transform: scale(.5) translateY(12%); }
+  20%  { opacity: 1; transform: scale(1.02) translateY(0) rotate(-5deg); }
+  50%  { transform: translate(7%, -10%) rotate(6deg); opacity: 1; }
+  78%  { transform: translate(-6%, -19%) rotate(-4deg); opacity: 1; }
+  100% { opacity: 0; transform: translate(3%, -30%) rotate(3deg) scale(.9); }
+}
+
+/* C · 小鸡出壳：从蛋里蹦出来 */
+.fx-anim-C { animation-name: fxChick; }
+@keyframes fxChick {
+  0%   { opacity: 0; transform: scale(.35) translateY(22%); }
+  22%  { opacity: 1; transform: scale(1.12) translateY(-4%); }
+  38%  { transform: scale(.94) translateY(8%); }
+  58%  { opacity: 1; transform: scale(1.06) translateY(-14%) rotate(-5deg); }
+  80%  { transform: scale(1) translateY(2%) rotate(4deg); }
+  100% { opacity: 0; transform: scale(.72) translateY(-16%) rotate(-3deg); }
+}
+
+/* D · 恐龙蹦跳：开心地蹦两下 */
+.fx-anim-D { animation-name: fxDino; }
+@keyframes fxDino {
+  0%   { opacity: 0; transform: scale(.5) translateY(14%); }
+  16%  { opacity: 1; transform: scale(1) translateY(0); }
+  32%  { transform: scale(1.05, .92) translateY(-16%) rotate(-4deg); }
+  48%  { transform: scale(1) translateY(0); }
+  64%  { opacity: 1; transform: scale(1.06, .92) translateY(-20%) rotate(5deg); }
+  82%  { transform: scale(1) translateY(0); }
+  100% { opacity: 0; transform: scale(.75) translateY(-12%); }
+}
+
+/* E · 彩虹出现：慢慢展开绽放 */
+.fx-anim-E { animation-name: fxRainbow; }
+@keyframes fxRainbow {
+  0%   { opacity: 0; transform: scale(.4, .12) translateY(14%); }
+  28%  { opacity: 1; transform: scale(1.08, 1.04) translateY(-2%); }
+  50%  { transform: scale(1) translateY(0) rotate(-3deg); }
+  78%  { opacity: 1; transform: scale(1.04) translateY(-5%) rotate(3deg); }
+  100% { opacity: 0; transform: scale(.85) translateY(-14%); }
+}
+
+/* F · 火箭发射：先抖再咻地飞向天空 */
+.fx-anim-F { animation-name: fxRocket; }
+@keyframes fxRocket {
+  0%   { opacity: 0; transform: scale(.45) translateY(16%); }
+  16%  { opacity: 1; transform: scale(1) translateY(2%) rotate(-3deg); }
+  26%  { transform: translateY(4%) rotate(3deg); }
+  52%  { opacity: 1; transform: scale(.96) translateY(-12%) rotate(0); }
+  100% { opacity: 0; transform: scale(.65) translateY(-34%); }
+}
+
+/* G · 青蛙跳跃：跳上荷叶的弧线 */
+.fx-anim-G { animation-name: fxFrog; }
+@keyframes fxFrog {
+  0%   { opacity: 0; transform: scale(.45) translateY(14%); }
+  18%  { opacity: 1; transform: scale(1.08, .88) translateY(4%); }
+  38%  { transform: scale(1) translate(6%, -18%) rotate(-6deg); }
+  58%  { opacity: 1; transform: scale(1.05, .9) translate(10%, 2%); }
+  78%  { transform: scale(1) translate(12%, -12%) rotate(5deg); }
+  100% { opacity: 0; transform: scale(.75) translate(14%, -18%); }
+}
+
+/* H · 爱心跳动：扑通扑通两下 */
+.fx-anim-H { animation-name: fxHeart; }
+@keyframes fxHeart {
+  0%   { opacity: 0; transform: scale(.4); }
+  18%  { opacity: 1; transform: scale(1.2); }
+  32%  { transform: scale(.96); }
+  48%  { opacity: 1; transform: scale(1.18) translateY(-5%); }
+  64%  { transform: scale(.98); }
+  82%  { opacity: 1; transform: scale(1.06) translateY(-8%); }
+  100% { opacity: 0; transform: scale(.65) translateY(-16%); }
+}
+
+/* I · 冰淇淋：甜甜地弹出来晃一晃 */
+.fx-anim-I { animation-name: fxIcecream; }
+@keyframes fxIcecream {
+  0%   { opacity: 0; transform: scale(.35) translateY(20%); }
+  24%  { opacity: 1; transform: scale(1.12) translateY(-6%) rotate(-6deg); }
+  46%  { transform: scale(.96) rotate(6deg); }
+  70%  { opacity: 1; transform: scale(1.04) rotate(-3deg) translateY(-5%); }
+  100% { opacity: 0; transform: scale(.72) translateY(-18%) rotate(2deg); }
+}
+
+/* J · 水母漂浮：慢悠悠上下浮沉 */
+.fx-anim-J { animation-name: fxJelly; }
+@keyframes fxJelly {
+  0%   { opacity: 0; transform: scale(.5) translateY(14%); }
+  22%  { opacity: 1; transform: scale(1.02, 1.08) translateY(-4%); }
+  48%  { transform: scale(1.06, .94) translate(8%, 6%); opacity: 1; }
+  74%  { transform: scale(.98, 1.06) translate(-6%, -10%); opacity: 1; }
+  100% { opacity: 0; transform: scale(.8) translate(3%, -22%); }
+}
+
+/* K · 袋鼠跳跃：大力弹簧跳 */
+.fx-anim-K { animation-name: fxKangaroo; }
+@keyframes fxKangaroo {
+  0%   { opacity: 0; transform: scale(.45) translateY(18%); }
+  16%  { opacity: 1; transform: scale(1.12, .86) translateY(6%); }
+  38%  { transform: scale(1) translateY(-22%) rotate(-5deg); }
+  56%  { opacity: 1; transform: scale(1.1, .88) translateY(4%); }
+  78%  { transform: scale(1) translateY(-18%) rotate(5deg); }
+  100% { opacity: 0; transform: scale(.75) translateY(-22%); }
+}
+
+/* L · 瓢虫飞行：绕着小圈飞向花朵 */
+.fx-anim-L { animation-name: fxLadybug; }
+@keyframes fxLadybug {
+  0%   { opacity: 0; transform: scale(.45) translateY(12%); }
+  20%  { opacity: 1; transform: scale(1.04) translate(-8%, -4%) rotate(-10deg); }
+  44%  { transform: translate(9%, -12%) rotate(8deg); opacity: 1; }
+  68%  { transform: translate(-6%, -19%) rotate(-7deg); opacity: 1; }
+  100% { opacity: 0; transform: scale(.7) translate(6%, -26%) rotate(5deg); }
+}
+
+/* M · 月亮眨眼：轻轻摇晃眨眼睛 */
+.fx-anim-M { animation-name: fxMoon; }
+@keyframes fxMoon {
+  0%   { opacity: 0; transform: scale(.45) rotate(-20deg); }
+  24%  { opacity: 1; transform: scale(1.06) rotate(8deg) translateY(-4%); }
+  48%  { transform: scale(.98) rotate(-8deg) translateY(2%); }
+  74%  { opacity: 1; transform: scale(1.05) rotate(6deg) translateY(-7%); }
+  100% { opacity: 0; transform: scale(.75) rotate(0) translateY(-18%); }
+}
+
+/* N · 小鱼游泳：摆着尾巴游走吐泡泡 */
+.fx-anim-N { animation-name: fxFish; }
+@keyframes fxFish {
+  0%   { opacity: 0; transform: scale(.45) translateX(-16%); }
+  22%  { opacity: 1; transform: scale(1.03) translateX(-4%) translateY(4%); }
+  48%  { transform: translateX(6%) translateY(-6%) rotate(-4deg); opacity: 1; }
+  74%  { transform: translateX(10%) translateY(3%) rotate(3deg); opacity: 1; }
+  100% { opacity: 0; transform: scale(.75) translateX(20%) translateY(-4%); }
+}
+
+/* O · 章鱼挥手：摇着触手轻轻浮起 */
+.fx-anim-O { animation-name: fxOctopus; }
+@keyframes fxOctopus {
+  0%   { opacity: 0; transform: scale(.45) translateY(16%); }
+  22%  { opacity: 1; transform: scale(1.04) translateY(0) rotate(-6deg); }
+  48%  { transform: translate(7%, -8%) rotate(7deg); opacity: 1; }
+  74%  { transform: translate(-6%, -14%) rotate(-5deg); opacity: 1; }
+  100% { opacity: 0; transform: scale(.75) translateY(-24%); }
+}
+
+/* P · 企鹅走路：一摇一摆走开 */
+.fx-anim-P { animation-name: fxPenguin; }
+@keyframes fxPenguin {
+  0%   { opacity: 0; transform: scale(.45) translateY(12%); }
+  18%  { opacity: 1; transform: scale(1) translateY(0) rotate(-9deg); }
+  36%  { transform: translateX(5%) translateY(-3%) rotate(9deg); }
+  56%  { opacity: 1; transform: translateX(9%) translateY(0) rotate(-8deg); }
+  78%  { transform: translateX(13%) translateY(-3%) rotate(7deg); }
+  100% { opacity: 0; transform: scale(.78) translateX(18%) translateY(-6%); }
+}
+
+/* Q · 小鸭游泳：在水面上轻轻滑行 */
+.fx-anim-Q { animation-name: fxDuckSwim; }
+@keyframes fxDuckSwim {
+  0%   { opacity: 0; transform: scale(.45) translateY(10%); }
+  20%  { opacity: 1; transform: scale(1.03) translateY(0) rotate(-3deg); }
+  45%  { transform: translate(7%, -4%) translateY(3%) rotate(3deg); opacity: 1; }
+  70%  { transform: translate(12%, -2%) translateY(-2%) rotate(-2deg); opacity: 1; }
+  100% { opacity: 0; transform: scale(.78) translate(18%, -4%); }
+}
+
+/* R · 兔子蹦跳：长耳朵一蹦一蹦 */
+.fx-anim-R { animation-name: fxRabbit; }
+@keyframes fxRabbit {
+  0%   { opacity: 0; transform: scale(.4) translateY(16%); }
+  18%  { opacity: 1; transform: scale(1.08, .9) translateY(4%); }
+  38%  { transform: scale(1) translateY(-20%) rotate(-4deg); }
+  56%  { opacity: 1; transform: scale(1.08, .9) translateY(4%); }
+  78%  { transform: scale(1) translateY(-16%) rotate(4deg); }
+  100% { opacity: 0; transform: scale(.72) translateY(-20%); }
+}
+
+/* S · 星星旋转：转个圈圈 */
+.fx-anim-S { animation-name: fxStar; }
+@keyframes fxStar {
+  0%   { opacity: 0; transform: scale(.35) rotate(-90deg); }
+  25%  { opacity: 1; transform: scale(1.12) rotate(30deg); }
+  55%  { opacity: 1; transform: scale(1) rotate(200deg) translateY(-6%); }
+  80%  { transform: scale(1.04) rotate(310deg) translateY(-10%); }
+  100% { opacity: 0; transform: scale(.65) rotate(360deg) translateY(-14%); }
+}
+
+/* T · 小火车：嘟嘟开走，一颠一颠 */
+.fx-anim-T { animation-name: fxTrain; }
+@keyframes fxTrain {
+  0%   { opacity: 0; transform: scale(.45) translateX(-16%); }
+  18%  { opacity: 1; transform: scale(1) translateX(-6%) translateY(-2%); }
+  38%  { transform: translateX(0) translateY(2%) rotate(-2deg); }
+  58%  { opacity: 1; transform: translateX(8%) translateY(-2%) rotate(1deg); }
+  80%  { transform: translateX(14%) translateY(1%); }
+  100% { opacity: 0; transform: scale(.78) translateX(22%); }
+}
+
+/* U · 雨伞打开：慢慢撑开再歪歪头 */
+.fx-anim-U { animation-name: fxUmbrella; }
+@keyframes fxUmbrella {
+  0%   { opacity: 0; transform: scaleY(.2) scaleX(.5) translateY(16%); }
+  30%  { opacity: 1; transform: scaleY(1.08) scaleX(1.05) translateY(-4%); }
+  52%  { transform: scale(1) rotate(-7deg); }
+  76%  { opacity: 1; transform: scale(1.03) rotate(6deg) translateY(-6%); }
+  100% { opacity: 0; transform: scale(.78) translateY(-18%); }
+}
+
+/* V · 风筝飞翔：乘着风斜斜飞高 */
+.fx-anim-V { animation-name: fxKite; }
+@keyframes fxKite {
+  0%   { opacity: 0; transform: scale(.45) translateY(14%) rotate(-10deg); }
+  22%  { opacity: 1; transform: scale(1.03) translate(-4%, -2%) rotate(8deg); }
+  48%  { transform: translate(7%, -12%) rotate(-8deg); opacity: 1; }
+  74%  { transform: translate(-3%, -20%) rotate(6deg); opacity: 1; }
+  100% { opacity: 0; transform: scale(.72) translate(5%, -30%) rotate(-4deg); }
+}
+
+/* W · 鲸鱼喷水：浮起来喷出水花 */
+.fx-anim-W { animation-name: fxWhale; }
+@keyframes fxWhale {
+  0%   { opacity: 0; transform: scale(.45) translateY(16%); }
+  22%  { opacity: 1; transform: scale(1.04) translateY(-6%) rotate(-4deg); }
+  46%  { transform: scale(.97) translateY(4%) rotate(4deg); opacity: 1; }
+  70%  { opacity: 1; transform: scale(1.03) translateY(-12%) rotate(-3deg); }
+  100% { opacity: 0; transform: scale(.75) translateY(-24%); }
+}
+
+/* X · 木琴演奏：左右敲一敲，弹出音符 */
+.fx-anim-X { animation-name: fxXylophone; }
+@keyframes fxXylophone {
+  0%   { opacity: 0; transform: scale(.45) translateY(12%); }
+  18%  { opacity: 1; transform: scale(1.04) rotate(-7deg); }
+  36%  { transform: scale(1.04) rotate(7deg); }
+  54%  { opacity: 1; transform: scale(1.06) rotate(-6deg) translateY(-4%); }
+  72%  { transform: scale(1.04) rotate(6deg) translateY(-6%); }
+  100% { opacity: 0; transform: scale(.72) translateY(-16%); }
+}
+
+/* Y · 小鸭摇摆：左右晃悠着走 */
+.fx-anim-Y { animation-name: fxDuckWaddle; }
+@keyframes fxDuckWaddle {
+  0%   { opacity: 0; transform: scale(.45) translateY(14%); }
+  18%  { opacity: 1; transform: scale(1.03) rotate(-11deg); }
+  36%  { transform: rotate(11deg) translateY(-4%); }
+  56%  { opacity: 1; transform: rotate(-10deg) translateY(-7%); }
+  78%  { transform: rotate(9deg) translateY(-10%); }
+  100% { opacity: 0; transform: scale(.74) translateY(-18%); }
+}
+
+/* Z · 斑马奔跑：撒开蹄子欢快跑走 */
+.fx-anim-Z { animation-name: fxZebra; }
+@keyframes fxZebra {
+  0%   { opacity: 0; transform: scale(.45) translateX(-14%) translateY(6%); }
+  18%  { opacity: 1; transform: scale(1.02) translateX(-5%) translateY(-5%); }
+  36%  { transform: translateX(2%) translateY(3%) rotate(-3deg); }
+  56%  { opacity: 1; transform: translateX(9%) translateY(-7%) rotate(2deg); }
+  78%  { transform: translateX(15%) translateY(2%) rotate(-2deg); }
+  100% { opacity: 0; transform: scale(.76) translateX(22%) translateY(-6%); }
+}
+
+/* 兜底动画：任何角色资源加载失败时保证游戏可继续 */
+.fx-anim-generic { animation-name: fxGeneric; }
+@keyframes fxGeneric {
+  0%   { opacity: 0; transform: scale(.5); }
+  30%  { opacity: 1; transform: scale(1.15) rotate(-5deg); }
+  65%  { opacity: 1; transform: scale(1) rotate(5deg) translateY(-6%); }
+  100% { opacity: 0; transform: scale(.65) translateY(-14%); }
+}
+
+/* 卡片反馈动画 */
+@keyframes cardPop {
+  0%   { transform: scale(1); }
+  45%  { transform: scale(1.09); }
+  100% { transform: scale(1); }
+}
+@keyframes cardNope {
+  0%, 100% { transform: translateX(0) rotate(0); }
+  22% { transform: translateX(-6px) rotate(-2.2deg); }
+  48% { transform: translateX(6px) rotate(2.2deg); }
+  74% { transform: translateX(-3px) rotate(-1deg); }
+}
+@keyframes cardAway {
+  0%   { opacity: 1; transform: scale(1); }
+  35%  { opacity: 1; transform: scale(1.07); }
+  100% { opacity: 0; transform: scale(.82); }
+}
+@keyframes cardDeal {
+  0%   { opacity: 0; transform: translateY(16px) scale(.9); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* 庆祝画面 */
+@keyframes celebrateIn {
+  0%   { opacity: 0; transform: scale(.75) translateY(18px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+@keyframes sunBounce {
+  0%, 100% { transform: translateY(0) rotate(-5deg); }
+  50%      { transform: translateY(-10px) rotate(5deg); }
+}
+@keyframes confettiFall {
+  0%   { opacity: 0; transform: translateY(-30px) rotate(0); }
+  15%  { opacity: 1; }
+  100% { opacity: 0; transform: translateY(70vh) rotate(360deg); }
+}
+@keyframes bubbleRise {
+  0%   { opacity: 0; transform: translateY(20px) scale(.6); }
+  25%  { opacity: .85; }
+  100% { opacity: 0; transform: translateY(-55vh) scale(1.25); }
+}

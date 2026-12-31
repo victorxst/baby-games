@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="摇摆小鸭">
+  <style>.wy{transform-origin:64px 128px;animation:wa .45s ease-in-out infinite alternate}.wyy{transform-origin:136px 128px;animation:wb .45s ease-in-out infinite alternate}@keyframes wa{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}@keyframes wb{from{transform:rotate(16deg)}to{transform:rotate(-16deg)}}</style>
+  <g stroke="#5B4A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M74 166 L66 182 L88 182M126 166 L134 182 L112 182" fill="#FFA64D"/>
+  <ellipse cx="100" cy="134" rx="42" ry="36" fill="#FFE27A"/>
+  <g class="wy"><path d="M62 126 Q38 112 48 146" fill="#FFD35C"/></g>
+  <g class="wyy"><path d="M138 126 Q162 112 152 146" fill="#FFD35C"/></g>
+  <circle cx="100" cy="84" r="34" fill="#FFE27A"/>
+  <path d="M84 52 Q100 36 116 52" fill="none" stroke="#FF8FA3" stroke-width="6"/>
+  <circle cx="100" cy="46" r="7" fill="#FF8FA3"/>
+  <path d="M80 90 L62 98 L80 106 Z" fill="#FFA64D"/>
+  <g class="f">
+    <ellipse cx="90.0" cy="88.4" rx="6.0" ry="3.6" fill="#FF9AA8" opacity=".75"/>
+    <ellipse cx="114.0" cy="88.4" rx="6.0" ry="3.6" fill="#FF9AA8" opacity=".75"/>
+    <circle cx="95.6" cy="82.0" r="4.2" fill="#46353F"/>
+    <circle cx="108.4" cy="82.0" r="4.2" fill="#46353F"/>
+    <circle cx="94.2" cy="80.4" r="1.6" fill="#fff"/>
+    <circle cx="107.0" cy="80.4" r="1.6" fill="#fff"/>
+    <path d="M94.8 92.4 Q102.0 100.4 109.2 92.4" fill="none" stroke="#5B4A54" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>
