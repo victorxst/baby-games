@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img">
+<defs>
+  <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#5B6B7C" stop-opacity=".20"/>
+    <stop offset="100%" stop-color="#5B6B7C" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+<linearGradient id="shoe" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#AEE0FF"/><stop offset="100%" stop-color="#6BC0F7"/>
+</linearGradient>
+</defs>
+<ellipse cx="120" cy="216" rx="66" ry="11" fill="url(#shadow)"/>
+<path d="M48 148 q16 -12 36 -12 l20 -40 q6 -10 18 -4 l14 24 q34 6 56 28 q12 12 4 30 q-6 14 -26 14 H60 q-18 0 -20 -18Z"
+  fill="url(#shoe)" stroke="#4B9DD8" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M48 178 h164" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+  <path d="M102 122 l14 16 M116 114 l14 18" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(134 158) scale(0.5)">
+  <circle cx="-20" cy="-4" r="5.4" fill="#2E648A"/><circle cx="20" cy="-4" r="5.4" fill="#2E648A"/>
+  <circle cx="-21.5" cy="-6" r="2" fill="#fff"/><circle cx="18.5" cy="-6" r="2" fill="#fff"/>
+  <ellipse cx="-34" cy="8" rx="7.5" ry="4.5" fill="#FF9EA8" opacity=".65"/>
+  <ellipse cx="34" cy="8" rx="7.5" ry="4.5" fill="#FF9EA8" opacity=".65"/>
+  <path d="M-11 8 Q0 20.0 11 8" fill="none" stroke="#2E648A" stroke-width="3.6" stroke-linecap="round"/>
+</g>
+</svg>

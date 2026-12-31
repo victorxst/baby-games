@@ -1,0 +1,162 @@
+/* =====================================================================
+   汉字小乐园 · 点击反馈动画
+   每个汉字对应一个专属动作，短促、柔和、一次点击一个反馈。
+   ===================================================================== */
+.anim-shine, .anim-glow, .anim-drift, .anim-fall, .anim-wave, .anim-hop,
+.anim-wink, .anim-sway, .anim-bloom, .anim-flutter, .anim-pop, .anim-wag,
+.anim-swim, .anim-wiggle, .anim-nod, .anim-rise,
+.tap-pop, .char-bump, .bunny-clap, .target-celebrate, .magic-char-wobble {
+  transform-origin: 50% 72%;
+}
+
+.anim-shine { animation: a-shine .9s ease-in-out; }
+@keyframes a-shine {
+  0%,100% { transform: scale(1) rotate(0); filter: brightness(1); }
+  35% { transform: scale(1.15) rotate(-8deg); filter: brightness(1.12) drop-shadow(0 0 18px #FFE07A); }
+  70% { transform: scale(1.08) rotate(7deg); }
+}
+
+.anim-glow { animation: a-glow 1s ease-in-out; }
+@keyframes a-glow {
+  0%,100% { transform: rotate(0) scale(1); }
+  40% { transform: rotate(-14deg) scale(1.1); filter: drop-shadow(0 0 20px #FFE49A); }
+  75% { transform: rotate(9deg) scale(1.04); }
+}
+
+.anim-drift { animation: a-drift 1s ease-in-out; }
+@keyframes a-drift {
+  0%,100% { transform: translateX(0) translateY(0); }
+  35% { transform: translateX(-22px) translateY(-8px) scale(1.04); }
+  70% { transform: translateX(18px) translateY(4px); }
+}
+
+.anim-fall { animation: a-fall .85s ease-in-out; }
+@keyframes a-fall {
+  0%,100% { transform: translateY(0); }
+  30% { transform: translateY(-14px) scale(1.05); }
+  65% { transform: translateY(12px) scale(.96); }
+}
+
+.anim-wave { animation: a-wave .9s ease-in-out; }
+@keyframes a-wave {
+  0%,100% { transform: rotate(0); }
+  25% { transform: rotate(-12deg) translateY(-4px); }
+  55% { transform: rotate(12deg) translateY(-6px); }
+  80% { transform: rotate(-6deg); }
+}
+
+.anim-hop { animation: a-hop .85s cubic-bezier(.34,1.56,.64,1); }
+@keyframes a-hop {
+  0%,100% { transform: translateY(0) scale(1, 1); }
+  25% { transform: translateY(0) scale(1.12, .86); }
+  52% { transform: translateY(-42px) scale(.94, 1.1); }
+  78% { transform: translateY(0) scale(1.06, .92); }
+}
+
+.anim-wink { animation: a-wink .8s ease-in-out; }
+@keyframes a-wink {
+  0%,100% { transform: scale(1, 1); }
+  30% { transform: scale(1.08, .82); }
+  55% { transform: scale(1.05, 1.08); }
+}
+
+.anim-sway { animation: a-sway 1s ease-in-out; }
+@keyframes a-sway {
+  0%,100% { transform: rotate(0); }
+  30% { transform: rotate(-9deg) scale(1.04); }
+  65% { transform: rotate(9deg) scale(1.03); }
+}
+
+.anim-bloom { animation: a-bloom .95s cubic-bezier(.34,1.56,.64,1); }
+@keyframes a-bloom {
+  0% { transform: scale(.72) rotate(-24deg); }
+  55% { transform: scale(1.18) rotate(10deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+
+.anim-flutter { animation: a-flutter 1s ease-in-out; }
+@keyframes a-flutter {
+  0%,100% { transform: translate(0, 0) rotate(0); }
+  25% { transform: translate(-16px, -20px) rotate(-12deg); }
+  55% { transform: translate(14px, -32px) rotate(10deg); }
+  80% { transform: translate(-6px, -10px) rotate(-5deg); }
+}
+
+.anim-pop { animation: a-pop .8s cubic-bezier(.34,1.56,.64,1); }
+@keyframes a-pop {
+  0% { transform: scale(.75); }
+  45% { transform: scale(1.22) rotate(-6deg); }
+  75% { transform: scale(.96) rotate(3deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+
+.anim-wag { animation: a-wag .9s ease-in-out; }
+@keyframes a-wag {
+  0%,100% { transform: rotate(0) translateY(0); }
+  25% { transform: rotate(-10deg) translateY(-8px); }
+  55% { transform: rotate(10deg) translateY(-8px); }
+  80% { transform: rotate(-5deg); }
+}
+
+.anim-swim { animation: a-swim 1s ease-in-out; }
+@keyframes a-swim {
+  0%,100% { transform: translateX(0) rotate(0); }
+  30% { transform: translateX(-20px) translateY(-8px) rotate(-6deg); }
+  65% { transform: translateX(20px) translateY(6px) rotate(6deg); }
+}
+
+.anim-wiggle { animation: a-wiggle .85s ease-in-out; }
+@keyframes a-wiggle {
+  0%,100% { transform: rotate(0) scale(1); }
+  20% { transform: rotate(-9deg) scale(1.07); }
+  45% { transform: rotate(9deg) scale(1.07); }
+  70% { transform: rotate(-5deg) scale(1.02); }
+}
+
+.anim-nod { animation: a-nod .8s ease-in-out; }
+@keyframes a-nod {
+  0%,100% { transform: translateY(0) rotate(0); }
+  30% { transform: translateY(9px) rotate(3deg); }
+  60% { transform: translateY(-8px) rotate(-3deg); }
+}
+
+.anim-rise { animation: a-rise 1s cubic-bezier(.34,1.56,.64,1); }
+@keyframes a-rise {
+  0%,100% { transform: translateY(0) scale(1); }
+  45% { transform: translateY(-30px) scale(1.1); }
+  75% { transform: translateY(-8px) scale(1.03); }
+}
+
+/* 汉字与角色的通用反馈 */
+.tap-pop { animation: a-pop .55s cubic-bezier(.34,1.56,.64,1); }
+.char-bump { animation: a-char-bump .65s ease-out; }
+@keyframes a-char-bump {
+  0%,100% { transform: scale(1) rotate(0); }
+  35% { transform: scale(1.22) rotate(-5deg); }
+  70% { transform: scale(1.06) rotate(3deg); }
+}
+.bunny-clap { animation: a-clap .8s ease-in-out; }
+@keyframes a-clap {
+  0%,100% { transform: translateY(0) scale(1); }
+  25% { transform: translateY(-14px) scale(1.08) rotate(-6deg); }
+  55% { transform: translateY(-6px) scale(1.05) rotate(6deg); }
+  80% { transform: translateY(-10px) rotate(-3deg); }
+}
+.target-celebrate { animation: a-celebrate .95s cubic-bezier(.34,1.56,.64,1); }
+@keyframes a-celebrate {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.2) translateY(-16px) rotate(-8deg); }
+  65% { transform: scale(1.08) translateY(2px) rotate(6deg); }
+  100% { transform: scale(1); }
+}
+.magic-char-wobble { animation: a-wobble .65s ease-in-out; }
+@keyframes a-wobble {
+  0%,100% { transform: rotate(0) scale(1); }
+  25% { transform: rotate(-12deg) scale(1.12); }
+  55% { transform: rotate(10deg) scale(.92); }
+  80% { transform: rotate(-4deg) scale(1.05); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

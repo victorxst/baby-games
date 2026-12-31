@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img">
+<defs>
+  <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#5B6B7C" stop-opacity=".20"/>
+    <stop offset="100%" stop-color="#5B6B7C" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+
+</defs>
+<ellipse cx="120" cy="216" rx="66" ry="11" fill="url(#shadow)"/>
+<circle cx="112" cy="118" r="60" fill="#FFE0BC" stroke="#E5AE82" stroke-width="4.5"/>
+  <path d="M80 74 q4 -26 32 -26 t32 26 q-14 -10 -32 -8 q-18 -2 -32 8Z" fill="#7B5A45"/>
+  <path d="M78 102 q10 -10 20 0 M126 102 q10 -10 20 0" fill="none" stroke="#5B4636" stroke-width="5" stroke-linecap="round"/>
+  <path d="M112 142 q12 10 24 0" fill="none" stroke="#8C3B3C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M164 118 h30 l-6 62 h-18Z" fill="#B8E4FF" stroke="#5FB8EA" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M172 112 h14" stroke="#5FB8EA" stroke-width="5" stroke-linecap="round"/>
+  <path d="M160 142 l-14 4" stroke="#8BD5FF" stroke-width="5" stroke-linecap="round"/>
+</svg>

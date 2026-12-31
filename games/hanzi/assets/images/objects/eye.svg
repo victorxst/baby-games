@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img">
+<defs>
+  <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#5B6B7C" stop-opacity=".20"/>
+    <stop offset="100%" stop-color="#5B6B7C" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+
+</defs>
+
+<path d="M34 124 q86 -68 172 0 q-86 68 -172 0Z" fill="#FFFFFF" stroke="#7FBDEB" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="120" cy="124" r="40" fill="#69C4F5" stroke="#4BA3DC" stroke-width="3.5"/>
+  <circle cx="120" cy="124" r="22" fill="#3A3A52"/>
+  <circle cx="112" cy="114" r="9" fill="#FFFFFF"/><circle cx="130" cy="134" r="4" fill="#FFFFFF" opacity=".8"/>
+  <path d="M40 78 q18 -16 36 -14 M180 78 q-18 -16 -36 -14" fill="none" stroke="#9B8265" stroke-width="5" stroke-linecap="round"/>
+  <path d="M196 61.0l1.9599999999999997 5.04 5.04 1.9599999999999997 -5.04 1.9599999999999997 -1.9599999999999997 5.04 -1.9599999999999997 -5.04 -5.04 -1.9599999999999997 5.04 -1.9599999999999997Z" fill="#FFD86B"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img">
+<defs>
+  <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#5B6B7C" stop-opacity=".20"/>
+    <stop offset="100%" stop-color="#5B6B7C" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+
+</defs>
+
+<g transform="translate(94 120) rotate(0) scale(0.82) translate(-120 -120)"><ellipse cx="94" cy="62" rx="17" ry="42" transform="rotate(-12 94 62)" fill="#FFFFFF" stroke="#E5B9C8" stroke-width="4"/>
+      <ellipse cx="94" cy="64" rx="9" ry="28" transform="rotate(-12 94 64)" fill="#FFC0D3"/>
+      <ellipse cx="146" cy="62" rx="17" ry="42" transform="rotate(12 146 62)" fill="#FFFFFF" stroke="#E5B9C8" stroke-width="4"/>
+      <ellipse cx="146" cy="64" rx="9" ry="28" transform="rotate(12 146 64)" fill="#FFC0D3"/>
+      <ellipse cx="120" cy="142" rx="58" ry="56" fill="#FFFFFF" stroke="#E5B9C8" stroke-width="4.5"/>
+      <ellipse cx="92" cy="108" rx="13" ry="20" transform="rotate(-22 92 108)" fill="url(#shine)"/>
+      <ellipse cx="120" cy="158" rx="26" ry="18" fill="#FFC0D3" opacity=".45"/>
+      <g transform="translate(120 138) scale(0.95)">
+  <circle cx="-20" cy="-4" r="5.4" fill="#4A2B2A"/><circle cx="20" cy="-4" r="5.4" fill="#4A2B2A"/>
+  <circle cx="-21.5" cy="-6" r="2" fill="#fff"/><circle cx="18.5" cy="-6" r="2" fill="#fff"/>
+  <ellipse cx="-34" cy="8" rx="7.5" ry="4.5" fill="#FFAFC2" opacity=".65"/>
+  <ellipse cx="34" cy="8" rx="7.5" ry="4.5" fill="#FFAFC2" opacity=".65"/>
+  <path d="M-11 8 Q0 20.0 11 8" fill="none" stroke="#8C3B3C" stroke-width="3.6" stroke-linecap="round"/>
+</g></g><path d="M158 120 h30" stroke="#9CC9F7" stroke-width="7" stroke-linecap="round"/><path d="M174 104 l16 16 -16 16" fill="none" stroke="#9CC9F7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M196 64.0l1.68 4.32 4.32 1.68 -4.32 1.68 -1.68 4.32 -1.68 -4.32 -4.32 -1.68 4.32 -1.68Z" fill="#FFD86B"/>
+</svg>

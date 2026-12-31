@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="汉字小乐园 · 2岁宝宝汉字启蒙互动游戏，20个主题、100个汉字，点一点，玩一玩，离线可玩">
+<title>汉字小乐园 · 宝宝乐园</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<!-- 背景装饰（纯 SVG，离线可用） -->
+<div class="decor" aria-hidden="true">
+  <svg class="d-cloud-1" viewBox="0 0 220 120"><path d="M36 102h146a32 32 0 0 0 5 -64 a46 46 0 0 0 -87 -13 a35 35 0 0 0 -64 26 a26 26 0 0 0 0 51Z" fill="#fff"/></svg>
+  <svg class="d-cloud-2" viewBox="0 0 220 120"><path d="M36 102h146a32 32 0 0 0 5 -64 a46 46 0 0 0 -87 -13 a35 35 0 0 0 -64 26 a26 26 0 0 0 0 51Z" fill="#fff"/></svg>
+  <svg class="d-sun" viewBox="0 0 140 140">
+    <g stroke="#FFD35C" stroke-width="8" stroke-linecap="round"><path d="M70 8v16M70 116v16M8 70h16M116 70h16M25 25l11 11M104 104l11 11M115 25l-11 11M36 104l-11 11"/></g>
+    <circle cx="70" cy="70" r="36" fill="#FFE27A" stroke="#FFC948" stroke-width="3"/>
+    <circle cx="58" cy="65" r="3.8" fill="#E39B38"/><circle cx="82" cy="65" r="3.8" fill="#E39B38"/>
+    <path d="M60 80q10 10 20 0" stroke="#E39B38" stroke-width="3.8" fill="none" stroke-linecap="round"/>
+  </svg>
+  <svg class="d-star" style="top:22%;left:52%;width:20px" viewBox="0 0 32 32"><path d="M16 2l3.5 10.5L30 16l-10.5 3.5L16 30l-3.5-10.5L2 16l10.5-3.5Z" fill="#FFD15C"/></svg>
+  <svg class="d-star s2" style="top:68%;left:6%;width:16px" viewBox="0 0 32 32"><path d="M16 2l3.5 10.5L30 16l-10.5 3.5L16 30l-3.5-10.5L2 16l10.5-3.5Z" fill="#FFB8A0"/></svg>
+  <svg class="d-star s3" style="top:14%;left:80%;width:16px" viewBox="0 0 32 32"><path d="M16 2l3.5 10.5L30 16l-10.5 3.5L16 30l-3.5-10.5L2 16l10.5-3.5Z" fill="#8CD9FF"/></svg>
+</div>
+
+<!-- 公共顶栏：返回、主题名、我的乐园、声音、全屏 -->
+<div class="global-ui">
+  <div class="ui-left">
+    <button class="icon-btn with-text" id="backBtn" type="button" aria-label="返回宝宝乐园">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 6L9 16l10 10"/><path d="M9 16h16"/></svg>
+      <span id="backText">返回乐园</span>
+    </button>
+  </div>
+  <div class="brand-chip" id="brandChip"><span class="chip-emoji">☀️</span><span>汉字小乐园</span></div>
+  <div class="ui-right">
+    <button class="icon-btn with-text" id="gardenBtn" type="button" aria-label="我的小乐园">
+      <span>🌿</span><span>我的乐园</span>
+    </button>
+    <button class="icon-btn" id="soundBtn" type="button" aria-label="关闭声音" aria-pressed="true">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 12h5l7-6v20l-7-6H4z" fill="currentColor" stroke="none"/>
+        <path class="sound-wave" d="M21 11a7 7 0 0 1 0 10M25 7a12 12 0 0 1 0 18"/>
+        <path class="sound-off" d="M21 12l7 8M28 12l-7 8" style="display:none"/>
+      </svg>
+    </button>
+    <button class="icon-btn" id="fullBtn" type="button" aria-label="进入全屏">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path class="fs-enter" d="M5 12V5h7M20 5h7v7M27 20v7h-7M12 27H5v-7"/>
+        <path class="fs-exit" d="M12 5v7H5M20 5v7h7M27 20h-7v7M5 20h7v7" style="display:none"/>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<!-- 首页：20 个主题，每页 6 个，一屏展示无需滚动 -->
+<section class="view active" id="homeView" aria-label="汉字小乐园首页">
+  <div class="home-hero">
+    <div class="home-titles">
+      <h1>☀️ 汉字小乐园</h1>
+      <p>点一点，听一听，玩着玩着就认识啦</p>
+    </div>
+    <div class="hero-right">
+      <img class="hero-bunny" src="assets/images/animals/bunny.svg" alt="小白兔伙伴">
+      <button class="continue-btn" id="continueBtn" type="button">接着玩</button>
+    </div>
+  </div>
+  <div class="stage-pager">
+    <button class="pager-arrow" id="prevPage" type="button" aria-label="上一页主题">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L10 16l10 10"/></svg>
+    </button>
+    <div class="stage-grid" id="stageGrid"></div>
+    <button class="pager-arrow" id="nextPage" type="button" aria-label="下一页主题">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6l10 10-10 10"/></svg>
+    </button>
+  </div>
+  <div class="page-dots" id="pageDots"></div>
+</section>
+
+<!-- 主题游戏页：4 种场景共用容器 -->
+<section class="view" id="stageView" aria-label="主题游戏">
+  <div class="scene-tabs" id="sceneTabs" role="tablist" aria-label="选择玩法"></div>
+  <div class="scene-stage" id="sceneStage"></div>
+  <div class="scene-foot" id="sceneFoot"></div>
+</section>
+
+<!-- 我的乐园：随探索逐步热闹起来的装饰场景 -->
+<section class="view" id="gardenView" aria-label="我的小乐园">
+  <div class="garden-head">
+    <h2>🌿 我的小乐园</h2>
+    <span class="garden-note" id="gardenNote"></span>
+  </div>
+  <div class="garden-scene" id="gardenScene"></div>
+  <div class="garden-foot">
+    <button class="continue-btn" id="gardenBackBtn" type="button">回到主题</button>
+  </div>
+</section>
+
+<div class="fx-layer" id="fxLayer" aria-hidden="true"></div>
+
+<script src="js/hanzi-data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img">
+<defs>
+  <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#5B6B7C" stop-opacity=".20"/>
+    <stop offset="100%" stop-color="#5B6B7C" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+
+</defs>
+
+<path d="M52 56 h136" stroke="#8BCBF0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M120 64 v34" stroke="#63B4E5" stroke-width="4" stroke-dasharray="6 7" stroke-linecap="round"/>
+  <g transform="translate(120 162) rotate(0) scale(0.58) translate(-120 -120)"><path d="M62 120 q-34 -30 -42 0 q8 30 42 0Z" fill="#FF7B64" stroke="#E86E58" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M108 82 q12 -26 28 -4Z" fill="#FF7B64" stroke="#E86E58" stroke-width="3.5" stroke-linejoin="round"/>
+      <ellipse cx="124" cy="120" rx="68" ry="48" fill="#FF9D7A" stroke="#E8755C" stroke-width="4.5"/>
+      <ellipse cx="100" cy="94" rx="16" ry="10" transform="rotate(-22 100 94)" fill="url(#shine)"/>
+      <path d="M132 116 q14 12 28 0" fill="none" stroke="#E8755C" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="158" cy="112" r="5.5" fill="#4A2B2A"/><circle cx="156.5" cy="110.5" r="2" fill="#fff"/>
+      <ellipse cx="170" cy="126" rx="7" ry="4.5" fill="#FFB0B8" opacity=".7"/>
+      <path d="M154 128 q6 6 12 0" fill="none" stroke="#8C3B3C" stroke-width="3" stroke-linecap="round"/></g><ellipse cx="186" cy="86" rx="6" ry="8" fill="#8BD8FF"/><ellipse cx="64" cy="102" rx="5" ry="7" fill="#8BD8FF"/>
+</svg>
